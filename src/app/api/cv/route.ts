@@ -168,7 +168,6 @@ const RESUME: Record<Locale, ResumeContent> = {
     ],
     achievements: [
       "Led complex legacy-to-modern frontend migrations in enterprise environments.",
-      "Bridged design and engineering workflows to accelerate delivery by 35%.",
     ],
     labels: {
       summary: "Profile",
@@ -287,7 +286,6 @@ const RESUME: Record<Locale, ResumeContent> = {
     ],
     achievements: [
       "Lideré migraciones frontend complejas de sistemas legacy a arquitectura moderna.",
-      "Conecté workflows de diseño e ingeniería para acelerar entregas en 35%.",
     ],
     labels: {
       summary: "Perfil",
