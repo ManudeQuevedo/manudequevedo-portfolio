@@ -68,7 +68,7 @@ export function SiteHeader() {
             target="_blank"
             rel="noopener noreferrer"
             className="whitespace-nowrap rounded-[4px] border border-site-line px-3 py-2 text-sm transition-colors hover:border-site-accent hover:text-site-accent">
-            {t("header.cta")} ↗
+            Noctra<span className="hidden sm:inline"> Studio</span> ↗
           </a>
         </div>
       </div>

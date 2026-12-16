@@ -710,33 +710,11 @@
       "menu": "Sections"
     },
     "hero": {
-      "eyebrow": "Querétaro, Mexico · Software engineer",
+      "eyebrow": "Querétaro, Mexico",
       "title": "Hi, I'm Manu.",
-      "muted": "I like understanding how things work, doing them right, and never stopping learning.",
-      "body": "I've spent six-plus years building software, from e-commerce at scale to internal systems at a global firm. This is my home on the internet: what I know, what I've achieved, where I want to go and how I work. Come in, make yourself comfortable.",
-      "ctaPrimary": "Get to know me",
-      "ctaSecondary": "My journey"
-    },
-    "now": {
-      "title": "Right now",
-      "rows": [
-        {
-          "k": "Working at",
-          "v": "Goldman Sachs · AppBank (GSAM)"
-        },
-        {
-          "k": "Also",
-          "v": "Founder of Noctra Studio"
-        },
-        {
-          "k": "Learning",
-          "v": "Systems, AI agents, architecture"
-        },
-        {
-          "k": "Based in",
-          "v": "Querétaro, MX"
-        }
-      ]
+      "arc": "I started out uploading content to a website. Today I build systems at Goldman Sachs and run my own studio.",
+      "cta": "Start from the beginning",
+      "alt": "Portrait of Manu de Quevedo"
     },
     "profile": {
       "label": "Profile",
