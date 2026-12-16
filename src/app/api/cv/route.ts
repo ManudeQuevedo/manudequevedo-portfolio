@@ -121,10 +121,10 @@ const RESUME: Record<Locale, ResumeContent> = {
         period: "Apr 2023 - Apr 2026",
         location: "Mexico / Remote",
         bullets: [
-          "Spearheaded migration of critical UI components from legacy systems to Adobe Experience Manager (AEM), preserving brand consistency across global markets.",
-          "Achieved 90+ Google Lighthouse scores through lazy loading, asset optimization and strict WCAG accessibility standards.",
-          "Established design-to-engineering workflows between Figma and engineering, reducing UI cycle time by 35% and reducing technical debt.",
-          "Built proactive Splunk and Grafana monitoring dashboards to reduce incident response time in production.",
+          "Supported the Publishing team during a large-scale AEM migration, acting as the technical bridge between content and development teams.",
+          "Designed and implemented an onboarding and mentorship program from scratch: technical documentation and guides that reduced ramp-up time and recurring errors.",
+          "Pre-diagnosed performance issues and bugs in AEM's React-based components, collaborating with developers to accelerate resolution.",
+          "Conceptualized an internal knowledge base portal and designed its security architecture proposal, including SSO and role-based access control.",
         ],
       },
       {
@@ -240,10 +240,10 @@ const RESUME: Record<Locale, ResumeContent> = {
         period: "Abr 2023 – Abr 2026",
         location: "México / Remoto",
         bullets: [
-          "Lideré la migración de componentes críticos de UI desde sistemas legacy a Adobe Experience Manager (AEM), preservando consistencia de marca en mercados globales.",
-          "Logré scores 90+ en Google Lighthouse mediante lazy loading, optimización de assets y cumplimiento estricto de WCAG.",
-          "Estructuré el flujo diseño-a-ingeniería entre Figma e ingeniería, reduciendo el ciclo de desarrollo UI en 35% y bajando deuda técnica.",
-          "Construí dashboards proactivos con Splunk y Grafana para reducir tiempos de respuesta a incidentes en producción.",
+          "Apoyé al equipo de Publishing en una migración de AEM a gran escala, como puente técnico entre contenido y desarrollo.",
+          "Diseñé e implementé desde cero un programa de onboarding y mentoría: documentación técnica y guías que redujeron el ramp-up y los errores recurrentes.",
+          "Pre-diagnostiqué issues de performance y bugs en componentes React de AEM, colaborando con developers para acelerar la resolución.",
+          "Conceptualicé un portal interno de knowledge base y definí su propuesta de arquitectura de seguridad, incluyendo SSO y control de acceso basado en roles.",
         ],
       },
       {
