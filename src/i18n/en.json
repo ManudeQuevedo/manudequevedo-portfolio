@@ -88,7 +88,9 @@
         "highlight": "One project delivered (Woodax Design) and three more in progress. Alongside client work, I'm building an in-house tooling ecosystem that removes friction between the agency and its clients.",
         "details": [
           "Noctra Discovery: A dynamic discovery form platform clients can fill from any device. Replaces the broken download-edit-save-reattach workflow, reducing duplication, delays, and errors at the most critical stage of a project.",
-          "Noctra Ops: An internal system for dynamically generating proposals, contracts, and cancellation agreements (before and during development). Legally grounded, designed to give clients security and confidence from the first document. Estimated release: Q2 2027."
+          "Noctra Ops: An internal system for dynamically generating proposals, contracts, and cancellation agreements (before and during development). Legally grounded, designed to give clients security and confidence from the first document. Estimated release: Q2 2027.",
+          "Noctra Brand: Creates brand guidelines and deploys them to a URL so they can be explored dynamically, instead of a flat PDF.",
+          "Noctra Cal: A scheduling service with the same functionality as Calendly or Cal.com, included at no extra cost and with no subscription for clients who work with us."
         ],
         "tags": [
           "Next.js",
