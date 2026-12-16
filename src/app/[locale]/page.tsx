@@ -1,29 +1,28 @@
-import { SmoothScroll } from "@/components/ui/SmoothScroll";
-import { HeroSection } from "@/components/landing/HeroSection";
-import { MarqueeSection } from "@/components/landing/MarqueeSection";
-import { AboutSection } from "@/components/landing/AboutSection";
-import { ExperienceSection } from "@/components/landing/ExperienceSection";
-import { ServicesSection } from "@/components/landing/ServicesSection";
-import { ProjectsSection } from "@/components/landing/ProjectsSection";
-import { LanguageSwitcher } from "@/components/landing/LanguageSwitcher";
-import { ContactSection } from "@/components/landing/ContactSection";
+import { SiteHeader } from "@/components/site/SiteHeader";
+import { Hero } from "@/components/site/Hero";
+import { Profile } from "@/components/site/Profile";
+import { Journey } from "@/components/site/Journey";
+import { Stack } from "@/components/site/Stack";
+import { Goals } from "@/components/site/Goals";
+import { Projects } from "@/components/site/Projects";
+import { Studio } from "@/components/site/Studio";
+import { Contact } from "@/components/site/Contact";
 
-// HomePage composes the 3D-creator-style landing: hero, marquee, about, experience, services, projects and contact.
+// HomePage is a single static-feeling page: who I am, profile, journey, stack, goals, projects, then the hand-off to Noctra Studio.
 export default function HomePage() {
   return (
-    <SmoothScroll>
-      <main
-        className="landing-root w-full"
-        style={{ overflowX: "clip", backgroundColor: "#0C0C0C" }}>
-        <LanguageSwitcher />
-        <HeroSection />
-        <MarqueeSection />
-        <AboutSection />
-        <ExperienceSection />
-        <ServicesSection />
-        <ProjectsSection />
-        <ContactSection />
+    <div className="site min-h-screen">
+      <SiteHeader />
+      <main>
+        <Hero />
+        <Profile />
+        <Journey />
+        <Stack />
+        <Goals />
+        <Projects />
+        <Studio />
       </main>
-    </SmoothScroll>
+      <Contact />
+    </div>
   );
 }

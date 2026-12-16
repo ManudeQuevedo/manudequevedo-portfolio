@@ -72,7 +72,7 @@ export default async function LocaleLayout({
 
   return (
     <html lang={locale}>
-      <body className="antialiased font-body bg-dark text-primary" style={{ backgroundColor: "#0C0C0C" }}>
+      <body className="antialiased font-body bg-dark text-primary" style={{ backgroundColor: "#0a0a0a" }}>
         <NextIntlClientProvider messages={messages}>
           {children}
         </NextIntlClientProvider>

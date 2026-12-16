@@ -58,7 +58,7 @@
       },
       {
         "number": "03",
-        "title": "Me dueño del problema, no de la tarea.",
+        "title": "Soy dueño del problema, no de la tarea.",
         "body": "No delego tareas pasivamente. Tomo problemas, desaparezco un rato y regreso con algo mejor de lo que me pidieron."
       }
     ]
@@ -688,13 +688,155 @@
       "title": "Experiencia"
     },
     "meta": {
-      "title": "Manu de Quevedo | Frontend Engineer & UI Architect",
-      "description": "Frontend engineer que construye interfaces rápidas, seguras y que no se olvidan. Fundador de Noctra Studio, en Querétaro, para negocios en LATAM.",
-      "ogAlt": "Manu de Quevedo, Frontend Engineer"
+      "title": "Manu de Quevedo | Ingeniero de software y fundador de Noctra Studio",
+      "description": "Ingeniero de software en Querétaro. Mi trayectoria, mi stack, mis metas y los proyectos que he entregado. Colaboraciones a través de Noctra Studio.",
+      "ogAlt": "Manu de Quevedo, ingeniero de software"
     },
     "a11y": {
       "mainNav": "Navegación principal",
       "language": "Idioma"
+    }
+  },
+  "site": {
+    "nav": {
+      "profile": "Perfil",
+      "journey": "Trayectoria",
+      "stack": "Stack",
+      "goals": "Metas",
+      "projects": "Proyectos"
+    },
+    "header": {
+      "cta": "Noctra Studio",
+      "menu": "Secciones"
+    },
+    "hero": {
+      "eyebrow": "Querétaro, México · Ingeniero de software",
+      "title": "Hola, soy Manu.",
+      "muted": "Me gusta entender cómo funcionan las cosas, hacerlas bien y seguir aprendiendo.",
+      "body": "Llevo más de seis años construyendo software, de e-commerce a escala a sistemas internos en una firma global. Esta es mi casa en internet: lo que sé, lo que he logrado, a dónde quiero llegar y cómo trabajo. Pasa, ponte cómodo.",
+      "ctaPrimary": "Conóceme",
+      "ctaSecondary": "Mi trayectoria"
+    },
+    "now": {
+      "title": "Ahora mismo",
+      "rows": [
+        {
+          "k": "Trabajo en",
+          "v": "Goldman Sachs · AppBank (GSAM)"
+        },
+        {
+          "k": "También",
+          "v": "Fundador de Noctra Studio"
+        },
+        {
+          "k": "Aprendiendo",
+          "v": "Sistemas, agentes de IA, arquitectura"
+        },
+        {
+          "k": "Desde",
+          "v": "Querétaro, MX"
+        }
+      ]
+    },
+    "profile": {
+      "label": "Perfil",
+      "title": "Sobrio por diseño. Ambicioso por método.",
+      "intro": "Prefiero que el trabajo hable. Estas son las reglas con las que lo hago.",
+      "principles": [
+        {
+          "number": "01",
+          "title": "Los detalles no son extra. Son el producto.",
+          "body": "Ese último 10% es lo que separa a una buena UI de una que se recuerda. No me detengo en lo funcional, me detengo en lo correcto."
+        },
+        {
+          "number": "02",
+          "title": "Seguridad por defecto, no por checklist.",
+          "body": "Construyo con OWASP, RLS y rate-limiting desde el inicio. Una interfaz hermosa que expone datos no es un producto, es un riesgo."
+        },
+        {
+          "number": "03",
+          "title": "Soy dueño del problema, no de la tarea.",
+          "body": "No delego tareas pasivamente. Tomo problemas, desaparezco un rato y regreso con algo mejor de lo que me pidieron."
+        },
+        {
+          "number": "04",
+          "title": "Resultados antes que ruido.",
+          "body": "Mido lo que entrego. Si algo solo luce bien pero no mejora una métrica o la vida de quien lo usa, lo replanteo."
+        }
+      ]
+    },
+    "journey": {
+      "label": "Trayectoria",
+      "title": "El camino hasta aquí.",
+      "open": "Detalle",
+      "close": "Cerrar",
+      "founder": "Fundador"
+    },
+    "stack": {
+      "label": "Stack",
+      "title": "Lo que domino y lo que estoy aprendiendo.",
+      "intro": "Niveles honestos. Lo que sigo aprendiendo lo marco como tal.",
+      "levels": {
+        "expert": "Experto",
+        "proficient": "Competente",
+        "familiar": "Familiar",
+        "learning": "Aprendiendo"
+      },
+      "practical": "Uso práctico",
+      "legend": "Nivel"
+    },
+    "goals": {
+      "label": "Metas",
+      "title": "Hacia dónde voy.",
+      "intro": "Lo que persigo, con horizonte. Lo reviso cada año y lo ajusto sin drama.",
+      "short": {
+        "title": "Corto plazo",
+        "horizon": "Próximos 12 meses",
+        "items": [
+          "Entregar los proyectos en curso de Noctra Studio y lanzar Noctra Forge y Noctra Ops.",
+          "Profundizar en ingeniería de sistemas: cloud, observabilidad y arquitectura, desde el trabajo diario en Goldman Sachs.",
+          "Pasar de automatizar tareas con IA a diseñar flujos con agentes confiables y medibles.",
+          "Seguir mentoreando a otros desarrolladores que están empezando."
+        ]
+      },
+      "long": {
+        "title": "Largo plazo",
+        "horizon": "3 a 5 años",
+        "items": [
+          "Consolidar Noctra Studio como estudio de producto de referencia para negocios en LATAM, con software propio y recurrente.",
+          "Evolucionar de frontend engineer a arquitecto de sistemas, capaz de diseñar plataformas completas de punta a punta.",
+          "Construir productos propios con IA nativa, no como complemento.",
+          "Compartir lo que aprendo: escribir, mentorear y abrir parte del trabajo."
+        ]
+      }
+    },
+    "projects": {
+      "label": "Proyectos",
+      "title": "Trabajo entregado.",
+      "intro": "Selección corta de proyectos reales.",
+      "visit": "Ver sitio",
+      "items": {
+        "bridge-capital": "Sitio bilingüe para una asesoría de inversiones. Entregado en 3 semanas.",
+        "woodax-design": "Sitio de marca y catálogo para carpintería a medida, con layout shift en cero.",
+        "cnc-woodax": "Sitio del servicio de corte CNC del mismo cliente.",
+        "noctra-studio": "Mi estudio: sitio, marca y herramientas internas."
+      }
+    },
+    "studio": {
+      "label": "Colaboraciones",
+      "title": "¿Quieres trabajar conmigo? Empieza por Noctra Studio.",
+      "body": "Los proyectos para clientes pasan por mi estudio: propuesta por escrito, entrega clara y acompañamiento mensual. Este sitio es mi registro profesional; Noctra es donde se contrata.",
+      "cta": "Ir a noctra.studio",
+      "servicesLabel": "Qué hago"
+    },
+    "contact": {
+      "label": "Contacto",
+      "title": "Para conversar sobre ingeniería, mentoría o ideas, escríbeme.",
+      "body": "Para proyectos de negocio, el camino es Noctra Studio. Para todo lo demás, aquí estoy.",
+      "email": "Email",
+      "linkedin": "LinkedIn",
+      "cv": "Descargar CV",
+      "rights": "© 2026 Manu de Quevedo · Querétaro, México"
     }
   }
 }
