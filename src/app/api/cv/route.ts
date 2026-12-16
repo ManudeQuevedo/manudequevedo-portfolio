@@ -39,7 +39,7 @@ type ResumeContent = {
 const RESUME: Record<Locale, ResumeContent> = {
   en: {
     name: "MANUEL MATUS",
-    role: "Senior Frontend Engineer | React, Next.js & TypeScript | App Modernization & Migration",
+    role: "Frontend Engineer | React, Next.js & TypeScript | App Modernization & Migration",
     contact: [
       "Querétaro, Mexico",
       "[+52] 55 5500 0228",
@@ -47,7 +47,7 @@ const RESUME: Record<Locale, ResumeContent> = {
       "linkedin.com/in/manuelmatus",
     ],
     summary:
-      "Senior Frontend Engineer with 5+ years of experience specializing in large-scale application modernization and scalable UI systems. Expert in leading legacy migrations from AngularJS to React/Next.js and aligning high-fidelity design with engineering feasibility. Strong background in React, TypeScript, Next.js, AEM and ServiceNow enterprise ecosystems.",
+      "Frontend Engineer with 6+ years of experience specializing in large-scale application modernization and scalable UI systems. Expert in leading legacy migrations from AngularJS to React/Next.js and aligning high-fidelity design with engineering feasibility. Strong background in React, TypeScript, Next.js, AEM and ServiceNow enterprise ecosystems.",
     skills: [
       {
         category: "Frontend Core",
@@ -94,6 +94,16 @@ const RESUME: Record<Locale, ResumeContent> = {
     ],
     experience: [
       {
+        company: "Noctra Studio",
+        role: "Founder & Lead Engineer",
+        period: "Oct 2026 - Present",
+        location: "Querétaro, Mexico",
+        bullets: [
+          "Founded a web studio for LATAM businesses (Next.js, TypeScript, TailwindCSS, Supabase, SEO/GEO); one project delivered and three more in progress.",
+          "Building an in-house tooling ecosystem (Noctra Ops, Brand and Cal) that removes friction between the studio and its clients.",
+        ],
+      },
+      {
         company: "Goldman Sachs (GSAM)",
         role: "Software Engineer (AppBank)",
         period: "Apr 2026 - Present",
@@ -107,8 +117,8 @@ const RESUME: Record<Locale, ResumeContent> = {
       },
       {
         company: "Tata Consultancy Services (TCS)",
-        role: "Senior Frontend Developer (AEM Specialist)",
-        period: "Oct 2021 - Apr 2026",
+        role: "UI Developer (AEM)",
+        period: "Apr 2023 - Apr 2026",
         location: "Mexico / Remote",
         bullets: [
           "Spearheaded migration of critical UI components from legacy systems to Adobe Experience Manager (AEM), preserving brand consistency across global markets.",
@@ -118,10 +128,10 @@ const RESUME: Record<Locale, ResumeContent> = {
         ],
       },
       {
-        company: "Concentrix",
-        role: "Software Engineer (ServiceNow & Frontend)",
-        period: "Aug 2019 - Oct 2021",
-        location: "Remote",
+        company: "Concentrix Catalyst",
+        role: "Software Engineer / ServiceNow Developer",
+        period: "Sep 2019 - Apr 2023",
+        location: "Mexico / Hybrid",
         bullets: [
           "Executed migration of high-traffic modules from AngularJS to Angular 7/9, improving maintainability and responsiveness by 40%.",
           "Architected custom business logic for Incident and CMDB modules using JavaScript Business Rules and Script Includes.",
@@ -171,7 +181,7 @@ const RESUME: Record<Locale, ResumeContent> = {
   },
   es: {
     name: "MANUEL MATUS",
-    role: "Senior Frontend Engineer | React, Next.js y TypeScript | Modernización y Migración de Apps",
+    role: "Frontend Engineer | React, Next.js y TypeScript | Modernización y Migración de Apps",
     contact: [
       "Querétaro, México",
       "[+52] 55 5500 0228",
@@ -179,7 +189,7 @@ const RESUME: Record<Locale, ResumeContent> = {
       "linkedin.com/in/manuelmatus",
     ],
     summary:
-      "Senior Frontend Engineer con más de 5 años de experiencia en modernización de aplicaciones a gran escala y construcción de interfaces escalables. Especialista en migraciones complejas de AngularJS a React/Next.js y en conectar diseño de alta fidelidad con viabilidad técnica. Fuerte dominio de React, TypeScript y Next.js en entornos enterprise como AEM y ServiceNow.",
+      "Frontend Engineer con más de 6 años de experiencia en modernización de aplicaciones a gran escala y construcción de interfaces escalables. Especialista en migraciones complejas de AngularJS a React/Next.js y en conectar diseño de alta fidelidad con viabilidad técnica. Fuerte dominio de React, TypeScript y Next.js en entornos enterprise como AEM y ServiceNow.",
     skills: [
       {
         category: "Frontend Core",
@@ -203,6 +213,16 @@ const RESUME: Record<Locale, ResumeContent> = {
     ],
     experience: [
       {
+        company: "Noctra Studio",
+        role: "Founder & Lead Engineer",
+        period: "Oct 2026 – Actualidad",
+        location: "Querétaro, México",
+        bullets: [
+          "Fundé un estudio web para negocios en LATAM (Next.js, TypeScript, TailwindCSS, Supabase, SEO/GEO); un proyecto entregado y tres más en curso.",
+          "Construyo un ecosistema de herramientas propias (Noctra Ops, Brand y Cal) que elimina fricción entre el estudio y sus clientes.",
+        ],
+      },
+      {
         company: "Goldman Sachs (GSAM)",
         role: "Software Engineer (AppBank)",
         period: "Abr 2026 – Actualidad",
@@ -216,8 +236,8 @@ const RESUME: Record<Locale, ResumeContent> = {
       },
       {
         company: "Tata Consultancy Services (TCS)",
-        role: "Senior Frontend Developer (AEM Specialist)",
-        period: "Oct 2021 – Abr 2026",
+        role: "UI Developer (AEM)",
+        period: "Abr 2023 – Abr 2026",
         location: "México / Remoto",
         bullets: [
           "Lideré la migración de componentes críticos de UI desde sistemas legacy a Adobe Experience Manager (AEM), preservando consistencia de marca en mercados globales.",
@@ -227,10 +247,10 @@ const RESUME: Record<Locale, ResumeContent> = {
         ],
       },
       {
-        company: "Concentrix",
-        role: "Software Engineer (ServiceNow & Frontend)",
-        period: "Ago 2019 – Oct 2021",
-        location: "Remoto",
+        company: "Concentrix Catalyst",
+        role: "Software Engineer / ServiceNow Developer",
+        period: "Sep 2019 – Abr 2023",
+        location: "México / Híbrido",
         bullets: [
           "Ejecuté la migración de módulos de alto tráfico de AngularJS a Angular 7/9, mejorando mantenibilidad y respuesta en 40%.",
           "Arquitecté lógica de negocio para módulos de Incident y CMDB con JavaScript Business Rules y Script Includes.",
