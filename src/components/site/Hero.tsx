@@ -27,8 +27,8 @@ export async function Hero() {
           <Image
             src="/manu-portrait.webp"
             alt={t("alt")}
-            width={735}
-            height={690}
+            width={488}
+            height={457}
             priority
             sizes="(min-width: 1024px) 480px, 90vw"
             className="mx-auto h-auto w-full max-w-[420px] select-none lg:ml-auto lg:max-w-none"
