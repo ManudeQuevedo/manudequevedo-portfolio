@@ -88,8 +88,7 @@
         "highlight": "Un proyecto entregado (Woodax Design) y tres más en progreso. En paralelo a los proyectos de clientes, desarrollo in-house un ecosistema de herramientas que elimina la fricción entre la agencia y sus clientes.",
         "details": [
           "Noctra Discovery: Plataforma dinámica de formularios de discovery que los clientes pueden llenar desde cualquier dispositivo. Elimina el flujo roto de descargar, editar en Word, guardar y reenviar, reduciendo duplicidad, demoras y errores en la etapa más crítica del proyecto.",
-          "Noctra Ops: Sistema interno para la generación dinámica de propuestas, contratos y actas de cancelación (antes y durante el desarrollo). Todo apegado a marco legal, diseñado para brindar seguridad y confianza al cliente desde el primer documento. Release estimado: Q2 2027.",
-          "Noctra Forge (CRM con IA Nativa): CRM construido desde cero tomando los pain points reales de HubSpot y Pipedrive. La IA no es un add-on: está integrada en el flujo de trabajo. Adaptable a cada tipo de cliente, con curva de aprendizaje mínima. Release estimado: Q1 2027."
+          "Noctra Ops: Sistema interno para la generación dinámica de propuestas, contratos y actas de cancelación (antes y durante el desarrollo). Todo apegado a marco legal, diseñado para brindar seguridad y confianza al cliente desde el primer documento. Release estimado: Q2 2027."
         ],
         "tags": [
           "Next.js",
@@ -771,7 +770,7 @@
         "title": "Corto plazo",
         "horizon": "Próximos 12 meses",
         "items": [
-          "Entregar los proyectos en curso de Noctra Studio y lanzar Noctra Forge y Noctra Ops.",
+          "Entregar los proyectos en curso de Noctra Studio y lanzar Noctra Ops, Noctra Brand y Noctra Cal.",
           "Profundizar en ingeniería de sistemas: cloud, observabilidad y arquitectura, desde el trabajo diario en Goldman Sachs.",
           "Pasar de automatizar tareas con IA a diseñar flujos con agentes confiables y medibles.",
           "Seguir mentoreando a otros desarrolladores que están empezando."

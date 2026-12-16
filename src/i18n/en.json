@@ -88,8 +88,7 @@
         "highlight": "One project delivered (Woodax Design) and three more in progress. Alongside client work, I'm building an in-house tooling ecosystem that removes friction between the agency and its clients.",
         "details": [
           "Noctra Discovery: A dynamic discovery form platform clients can fill from any device. Replaces the broken download-edit-save-reattach workflow, reducing duplication, delays, and errors at the most critical stage of a project.",
-          "Noctra Ops: An internal system for dynamically generating proposals, contracts, and cancellation agreements (before and during development). Legally grounded, designed to give clients security and confidence from the first document. Estimated release: Q2 2027.",
-          "Noctra Forge (Native AI CRM): A CRM built from scratch using real pain points from HubSpot and Pipedrive as reference. AI is native to the workflow, not bolted on. Adaptable to each client type, minimal learning curve. Estimated release: Q1 2027."
+          "Noctra Ops: An internal system for dynamically generating proposals, contracts, and cancellation agreements (before and during development). Legally grounded, designed to give clients security and confidence from the first document. Estimated release: Q2 2027."
         ],
         "tags": [
           "Next.js",
@@ -771,7 +770,7 @@
         "title": "Short term",
         "horizon": "Next 12 months",
         "items": [
-          "Deliver Noctra Studio's current projects and launch Noctra Forge and Noctra Ops.",
+          "Deliver Noctra Studio's current projects and launch Noctra Ops, Noctra Brand and Noctra Cal.",
           "Go deeper on systems engineering: cloud, observability and architecture, from my daily work at Goldman Sachs.",
           "Move from automating tasks with AI to designing reliable, measurable agent workflows.",
           "Keep mentoring developers who are just starting out."
