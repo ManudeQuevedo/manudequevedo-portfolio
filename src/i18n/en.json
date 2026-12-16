@@ -707,7 +707,8 @@
     },
     "header": {
       "cta": "Noctra Studio",
-      "menu": "Sections"
+      "menu": "Sections",
+      "theme": "Switch light/dark theme"
     },
     "hero": {
       "eyebrow": "Querétaro, Mexico",

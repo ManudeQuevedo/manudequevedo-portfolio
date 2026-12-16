@@ -3,6 +3,22 @@
 @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&display=swap');
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Site colours resolve through variables so the light/dark switch is a single class on <html>. */
+@theme inline {
+  --color-site-bg: var(--site-bg);
+  --color-site-surface: var(--site-surface);
+  --color-site-line: var(--site-line);
+  --color-site-text: var(--site-text);
+  --color-site-muted: var(--site-muted);
+  --color-site-dim: var(--site-dim);
+  --color-site-accent: var(--site-accent);
+  --color-site-on-accent: var(--site-on-accent);
+  --color-site-studio: var(--site-studio);
+  --color-site-studio-text: var(--site-studio-text);
+}
+
 @theme {
   --color-brand: #FF6B00;
   --color-brand-dim: #CC5500;
@@ -17,13 +33,6 @@
   --spacing-component: 48px;
 
   /* Personal site, same design line as noctra.studio: Satoshi + mono data, near-black, neutral greys, one emerald accent. */
-  --color-site-bg: #0a0a0a;
-  --color-site-surface: #111111;
-  --color-site-line: rgba(255, 255, 255, 0.1);
-  --color-site-text: #fafafa;
-  --color-site-muted: #a3a3a3;
-  --color-site-dim: #737373;
-  --color-site-accent: #10b981;
   --font-satoshi: 'Satoshi', ui-sans-serif, system-ui, sans-serif;
   --font-data: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 }
@@ -370,7 +379,7 @@ html.lenis body {
 
 .site ::selection {
   background: var(--color-site-accent);
-  color: #04120d;
+  color: var(--color-site-on-accent);
 }
 
 .site section[id] {
@@ -383,4 +392,44 @@ html.lenis body {
 
 .site details > summary::-webkit-details-marker {
   display: none;
+}
+
+/* Light is the base palette; .dark (set by next-themes) switches to the noctra.studio look. */
+:root {
+  --site-bg: #fafafa;
+  --site-surface: #ffffff;
+  --site-line: rgba(0, 0, 0, 0.1);
+  --site-text: #0a0a0a;
+  --site-muted: #525252;
+  --site-dim: #737373;
+  --site-accent: #047857;
+  --site-on-accent: #ffffff;
+  --site-studio: #ecfdf5;
+  --site-studio-text: #3f5a4d;
+}
+
+.dark {
+  --site-bg: #0a0a0a;
+  --site-surface: #111111;
+  --site-line: rgba(255, 255, 255, 0.1);
+  --site-text: #fafafa;
+  --site-muted: #a3a3a3;
+  --site-dim: #737373;
+  --site-accent: #10b981;
+  --site-on-accent: #04120d;
+  --site-studio: #07130e;
+  --site-studio-text: #a7b8b0;
+}
+
+/* The page owns the whole canvas, including overscroll, whichever theme is active. */
+body:has(.site) {
+  background-color: var(--site-bg) !important;
+}
+
+.site {
+  color-scheme: light;
+}
+
+.dark .site {
+  color-scheme: dark;
 }

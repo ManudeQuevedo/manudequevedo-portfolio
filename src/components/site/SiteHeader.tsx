@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { LocaleToggle } from "./LocaleToggle";
+import { ThemeToggle } from "./ThemeToggle";
 
 const SECTIONS = ["profile", "journey", "stack", "goals", "projects"] as const;
 
@@ -63,6 +64,7 @@ export function SiteHeader() {
 
         <div className="flex items-center gap-2 sm:gap-4">
           <LocaleToggle />
+          <ThemeToggle />
           <a
             href={`https://noctra.studio/${locale}`}
             target="_blank"

@@ -46,7 +46,7 @@ export async function Contact() {
 
       <p
         aria-hidden
-        className="mt-20 select-none whitespace-nowrap text-center text-[clamp(2.5rem,10.6vw,10rem)] font-bold leading-[0.85] tracking-[-0.04em] text-white/[0.05]">
+        className="mt-20 select-none whitespace-nowrap text-center text-[clamp(2.5rem,10.6vw,10rem)] font-bold leading-[0.85] tracking-[-0.04em] text-site-text/[0.06]">
         Manu de Quevedo
       </p>
       <div className="mx-auto max-w-[1200px] px-5 py-6 font-data text-xs text-site-dim md:px-8">{t("rights")}</div>
