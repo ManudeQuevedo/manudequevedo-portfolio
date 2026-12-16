@@ -33,7 +33,6 @@ type ResumeContent = {
     projects: string;
     education: string;
     achievements: string;
-    poweredBy: string;
   };
 };
 
@@ -42,7 +41,7 @@ const RESUME: Record<Locale, ResumeContent> = {
     name: "MANUEL MATUS",
     role: "Senior Frontend Engineer | React, Next.js & TypeScript | App Modernization & Migration",
     contact: [
-      "Queretaro, Mexico",
+      "Querétaro, Mexico",
       "[+52] 55 5500 0228",
       "manu@noctra.studio",
       "linkedin.com/in/manuelmatus",
@@ -98,7 +97,7 @@ const RESUME: Record<Locale, ResumeContent> = {
         company: "Goldman Sachs (GSAM)",
         role: "Software Engineer (AppBank)",
         period: "Apr 2026 - Present",
-        location: "Queretaro, Mexico / Remote",
+        location: "Querétaro, Mexico / Remote",
         bullets: [
           "Validate errors and debug application code and SQL databases across the AppBank division of Goldman Sachs Asset Management.",
           "Monitor and troubleshoot AWS workloads (CloudWatch, EC2, S3) and use Splunk and Grafana for observability and incident triage.",
@@ -162,48 +161,33 @@ const RESUME: Record<Locale, ResumeContent> = {
       "Bridged design and engineering workflows to accelerate delivery by 35%.",
     ],
     labels: {
-      summary: "PROFESSIONAL SUMMARY",
-      skills: "TECHNICAL SKILLS",
-      experience: "PROFESSIONAL EXPERIENCE",
-      projects: "KEY PROJECTS & INDEPENDENT WORK",
-      education: "EDUCATION & CERTIFICATIONS",
-      achievements: "HIGHLIGHTS",
-      poweredBy: "Powered by",
+      summary: "Profile",
+      skills: "Skills",
+      experience: "Experience",
+      projects: "Selected work",
+      education: "Education",
+      achievements: "Highlights",
     },
   },
   es: {
     name: "MANUEL MATUS",
-    role: "Senior Frontend Engineer | React, Next.js y TypeScript | Modernizacion y Migracion de Apps",
+    role: "Senior Frontend Engineer | React, Next.js y TypeScript | Modernización y Migración de Apps",
     contact: [
-      "Queretaro, Mexico",
+      "Querétaro, México",
       "[+52] 55 5500 0228",
       "manu@noctra.studio",
       "linkedin.com/in/manuelmatus",
     ],
     summary:
-      "Senior Frontend Engineer con mas de 5 anos de experiencia en modernizacion de aplicaciones a gran escala y construccion de interfaces escalables. Especialista en migraciones complejas de AngularJS a React/Next.js y en conectar diseno de alta fidelidad con viabilidad tecnica. Fuerte dominio de React, TypeScript y Next.js en entornos enterprise como AEM y ServiceNow.",
+      "Senior Frontend Engineer con más de 5 años de experiencia en modernización de aplicaciones a gran escala y construcción de interfaces escalables. Especialista en migraciones complejas de AngularJS a React/Next.js y en conectar diseño de alta fidelidad con viabilidad técnica. Fuerte dominio de React, TypeScript y Next.js en entornos enterprise como AEM y ServiceNow.",
     skills: [
       {
         category: "Frontend Core",
-        items: [
-          "React.js",
-          "Next.js (App Router)",
-          "TypeScript",
-          "JavaScript (ES6+)",
-          "HTML5",
-          "CSS3",
-        ],
+        items: ["React.js", "Next.js (App Router)", "TypeScript", "JavaScript (ES6+)", "HTML5", "CSS3"],
       },
       {
         category: "UI y Performance",
-        items: [
-          "TailwindCSS",
-          "GSAP",
-          "Framer Motion",
-          "CSS Grid",
-          "Figma",
-          "Web Vitals Optimization",
-        ],
+        items: ["TailwindCSS", "GSAP", "Framer Motion", "CSS Grid", "Figma", "Web Vitals Optimization"],
       },
       {
         category: "Testing y Accesibilidad",
@@ -212,17 +196,8 @@ const RESUME: Record<Locale, ResumeContent> = {
       {
         category: "DevOps y Plataformas",
         items: [
-          "Git",
-          "Vercel",
-          "Splunk",
-          "Grafana",
-          "Jira",
-          "Agile/Scrum",
-          "AEM",
-          "ServiceNow (CSA)",
-          "AWS (CloudWatch, EC2, S3)",
-          "GitLab",
-          "SQL",
+          "Git", "Vercel", "Splunk", "Grafana", "Jira", "Agile/Scrum", "AEM",
+          "ServiceNow (CSA)", "AWS (CloudWatch, EC2, S3)", "GitLab", "SQL",
         ],
       },
     ],
@@ -230,10 +205,10 @@ const RESUME: Record<Locale, ResumeContent> = {
       {
         company: "Goldman Sachs (GSAM)",
         role: "Software Engineer (AppBank)",
-        period: "Abr 2026 - Actualidad",
-        location: "Queretaro, Mexico / Remoto",
+        period: "Abr 2026 – Actualidad",
+        location: "Querétaro, México / Remoto",
         bullets: [
-          "Valido errores y hago debug de codigo de aplicaciones y bases de datos SQL en la division AppBank de Goldman Sachs Asset Management.",
+          "Valido errores y hago debug de código de aplicaciones y bases de datos SQL en la división AppBank de Goldman Sachs Asset Management.",
           "Monitoreo y resuelvo incidencias en AWS (CloudWatch, EC2, S3) y uso Splunk y Grafana para observabilidad y triage de incidentes.",
           "Automatizo tareas operativas repetitivas con agentes de IA, reduciendo el esfuerzo manual del equipo.",
           "Contribuyo en seguridad de aplicaciones, flujos con GitLab y el UI/UX del sitio web de Advisor.",
@@ -242,34 +217,34 @@ const RESUME: Record<Locale, ResumeContent> = {
       {
         company: "Tata Consultancy Services (TCS)",
         role: "Senior Frontend Developer (AEM Specialist)",
-        period: "Oct 2021 - Abr 2026",
-        location: "Mexico / Remoto",
+        period: "Oct 2021 – Abr 2026",
+        location: "México / Remoto",
         bullets: [
-          "Lidere la migracion de componentes criticos de UI desde sistemas legacy a Adobe Experience Manager (AEM), preservando consistencia de marca en mercados globales.",
-          "Logre scores 90+ en Google Lighthouse mediante lazy loading, optimizacion de assets y cumplimiento estricto de WCAG.",
-          "Estructure el flujo diseno-a-ingenieria entre Figma e ingenieria, reduciendo el ciclo de desarrollo UI en 35% y bajando deuda tecnica.",
-          "Construi dashboards proactivos con Splunk y Grafana para reducir tiempos de respuesta a incidentes en produccion.",
+          "Lideré la migración de componentes críticos de UI desde sistemas legacy a Adobe Experience Manager (AEM), preservando consistencia de marca en mercados globales.",
+          "Logré scores 90+ en Google Lighthouse mediante lazy loading, optimización de assets y cumplimiento estricto de WCAG.",
+          "Estructuré el flujo diseño-a-ingeniería entre Figma e ingeniería, reduciendo el ciclo de desarrollo UI en 35% y bajando deuda técnica.",
+          "Construí dashboards proactivos con Splunk y Grafana para reducir tiempos de respuesta a incidentes en producción.",
         ],
       },
       {
         company: "Concentrix",
         role: "Software Engineer (ServiceNow & Frontend)",
-        period: "Aug 2019 - Oct 2021",
+        period: "Ago 2019 – Oct 2021",
         location: "Remoto",
         bullets: [
-          "Ejecute migracion de modulos de alto trafico de AngularJS a Angular 7/9, mejorando mantenibilidad y respuesta en 40%.",
-          "Arquitecte logica de negocio para modulos de Incident y CMDB con JavaScript Business Rules y Script Includes.",
-          "Incremente cobertura de pruebas con Jest y Mocha, ayudando a sostener 99.9% de estabilidad durante refactors mayores.",
+          "Ejecuté la migración de módulos de alto tráfico de AngularJS a Angular 7/9, mejorando mantenibilidad y respuesta en 40%.",
+          "Arquitecté lógica de negocio para módulos de Incident y CMDB con JavaScript Business Rules y Script Includes.",
+          "Incrementé la cobertura de pruebas con Jest y Mocha, ayudando a sostener 99.9% de estabilidad durante refactors mayores.",
         ],
       },
       {
         company: "Quiubas Mobile (adquirida por Twilio)",
-        role: "Frontend Engineer (Contrato / Proyecto de Migracion)",
-        period: "Apr 2019 - Aug 2019",
+        role: "Frontend Engineer (Contrato / Proyecto de Migración)",
+        period: "Abr 2019 – Ago 2019",
         location: "Remoto",
         bullets: [
-          "Reescribi el codebase cliente completo de AngularJS a Functional React.js como contribuidor clave de migracion.",
-          "Implemente React Hooks y patrones modernos de estado, reduciendo bundle size en 30%.",
+          "Reescribí el codebase cliente completo de AngularJS a Functional React.js como contribuidor clave de migración.",
+          "Implementé React Hooks y patrones modernos de estado, reduciendo el bundle size en 30%.",
         ],
       },
     ],
@@ -278,10 +253,10 @@ const RESUME: Record<Locale, ResumeContent> = {
         name: "Bridge Capital",
         role: "Lead Designer & Full Stack Developer",
         bullets: [
-          "Lidere el ciclo completo del producto desde UI/UX en Figma hasta implementacion productiva con paridad diseno-codigo.",
-          "Desarrolle calculadora de tasas en React para proyecciones ROI en tiempo real.",
-          "Integre generacion de PDF en navegador para exportar proyecciones financieras personalizadas.",
-          "Implemente captura de leads serverless con Resend y Vercel Functions.",
+          "Lideré el ciclo completo del producto desde UI/UX en Figma hasta implementación productiva con paridad diseño-código.",
+          "Desarrollé una calculadora de tasas en React para proyecciones de ROI en tiempo real.",
+          "Integré generación de PDF en el navegador para exportar proyecciones financieras personalizadas.",
+          "Implementé captura de leads serverless con Resend y Vercel Functions.",
         ],
       },
     ],
@@ -291,17 +266,16 @@ const RESUME: Record<Locale, ResumeContent> = {
       "Professional Google Cybersecurity Certificate | Google (En progreso)",
     ],
     achievements: [
-      "Lidere migraciones frontend complejas de sistemas legacy a arquitectura moderna.",
-      "Conecte workflows de diseno e ingenieria para acelerar entregas en 35%.",
+      "Lideré migraciones frontend complejas de sistemas legacy a arquitectura moderna.",
+      "Conecté workflows de diseño e ingeniería para acelerar entregas en 35%.",
     ],
     labels: {
-      summary: "RESUMEN PROFESIONAL",
-      skills: "HABILIDADES TECNICAS",
-      experience: "EXPERIENCIA PROFESIONAL",
-      projects: "PROYECTOS CLAVE",
-      education: "EDUCACION Y CERTIFICACIONES",
-      achievements: "LOGROS DESTACADOS",
-      poweredBy: "Powered by",
+      summary: "Perfil",
+      skills: "Habilidades",
+      experience: "Experiencia",
+      projects: "Proyectos",
+      education: "Educación",
+      achievements: "Logros",
     },
   },
 };
@@ -315,7 +289,6 @@ function wrapText(text: string, font: PDFFont, size: number, maxWidth: number) {
   const words = text.replace(/\s+/g, " ").trim().split(" ");
   const lines: string[] = [];
   let current = "";
-
   for (const word of words) {
     const candidate = current ? `${current} ${word}` : word;
     if (font.widthOfTextAtSize(candidate, size) <= maxWidth) {
@@ -325,33 +298,8 @@ function wrapText(text: string, font: PDFFont, size: number, maxWidth: number) {
       current = word;
     }
   }
-
   if (current) lines.push(current);
   return lines;
-}
-
-function roundedRectPath(
-  x: number,
-  y: number,
-  width: number,
-  height: number,
-  radius: number,
-) {
-  const r = Math.min(radius, width / 2, height / 2);
-  const x2 = x + width;
-  const y2 = y + height;
-  return [
-    `M ${x + r} ${y}`,
-    `L ${x2 - r} ${y}`,
-    `Q ${x2} ${y} ${x2} ${y + r}`,
-    `L ${x2} ${y2 - r}`,
-    `Q ${x2} ${y2} ${x2 - r} ${y2}`,
-    `L ${x + r} ${y2}`,
-    `Q ${x} ${y2} ${x} ${y2 - r}`,
-    `L ${x} ${y + r}`,
-    `Q ${x} ${y} ${x + r} ${y}`,
-    "Z",
-  ].join(" ");
 }
 
 export async function GET(request: NextRequest) {
@@ -359,271 +307,202 @@ export async function GET(request: NextRequest) {
   const data = RESUME[locale];
 
   const pdf = await PDFDocument.create();
+  pdf.setTitle(`${data.name} – CV`);
+  pdf.setAuthor("Manuel Matus");
   const regular = await pdf.embedFont(StandardFonts.Helvetica);
   const bold = await pdf.embedFont(StandardFonts.HelveticaBold);
 
-  const PAGE_WIDTH = 595.28;
-  const PAGE_HEIGHT = 841.89;
-  const cardX = 34;
-  const cardY = 24;
-  const cardW = PAGE_WIDTH - cardX * 2;
-  const cardH = PAGE_HEIGHT - 48;
-  const contentX = cardX + 22;
-  const contentW = cardW - 44;
-  const contentTopY = cardY + cardH - 38;
-  const contentBottomY = cardY + 54;
+  const PW = 595.28;
+  const PH = 841.89;
+  const M = 50; // outer margin
+  const LABEL_W = 104; // left label column
+  const GAP = 18;
+  const X = M + LABEL_W + GAP; // content x
+  const W = PW - M - X; // content width
+  const TOP = PH - 54;
+  const BOTTOM = 52;
 
-  const colors = {
-    bg: rgb(0.93, 0.95, 0.98),
-    card: rgb(0.985, 0.985, 0.985),
-    shadow: rgb(0.8, 0.83, 0.88),
-    title: rgb(0.09, 0.09, 0.09),
-    text: rgb(0.2, 0.2, 0.2),
-    muted: rgb(0.42, 0.44, 0.45),
-    line: rgb(0.08, 0.08, 0.08),
-    divider: rgb(0.83, 0.83, 0.83),
+  const c = {
+    ink: rgb(0.07, 0.07, 0.07),
+    text: rgb(0.22, 0.22, 0.22),
+    muted: rgb(0.45, 0.45, 0.45),
+    faint: rgb(0.62, 0.62, 0.62),
+    rule: rgb(0.86, 0.86, 0.86),
+    accent: rgb(0.02, 0.47, 0.34),
   };
 
-  let page: PDFPage = pdf.addPage([PAGE_WIDTH, PAGE_HEIGHT]);
-  let y = contentTopY;
+  let page: PDFPage = pdf.addPage([PW, PH]);
+  let y = TOP;
 
-  const drawPageFrame = () => {
-    page.drawRectangle({
-      x: 0,
-      y: 0,
-      width: PAGE_WIDTH,
-      height: PAGE_HEIGHT,
-      color: colors.bg,
-    });
-
-    const dotColor = rgb(0.79, 0.84, 0.92);
-    for (let row = 0; row < 3; row++) {
-      for (let col = 0; col < 12; col++) {
-        page.drawCircle({
-          x: 8 + col * 40,
-          y: PAGE_HEIGHT - 8 - row * 32,
-          size: 2.3,
-          color: dotColor,
-        });
-      }
+  const spaced = (
+    text: string,
+    x: number,
+    yy: number,
+    size: number,
+    font: PDFFont,
+    color: ReturnType<typeof rgb>,
+    tracking: number,
+  ) => {
+    let cx = x;
+    for (const ch of text) {
+      page.drawText(ch, { x: cx, y: yy, size, font, color });
+      cx += font.widthOfTextAtSize(ch, size) + tracking;
     }
-
-    page.drawSvgPath(roundedRectPath(cardX + 3, cardY - 3, cardW, cardH, 22), {
-      color: colors.shadow,
-      opacity: 0.32,
-    });
-    page.drawSvgPath(roundedRectPath(cardX, cardY, cardW, cardH, 22), {
-      color: colors.card,
-    });
-
-    page.drawText("www.manudequevedo.com", {
-      x: contentX,
-      y: cardY + 18,
-      size: 7.8,
-      font: regular,
-      color: colors.muted,
-    });
-    page.drawText(`${data.labels.poweredBy} manudequevedo.com`, {
-      x: cardX + cardW - 130,
-      y: cardY + 18,
-      size: 7.8,
-      font: regular,
-      color: colors.muted,
-    });
+    return cx - x - tracking;
   };
 
   const newPage = () => {
-    page = pdf.addPage([PAGE_WIDTH, PAGE_HEIGHT]);
-    y = contentTopY;
-    drawPageFrame();
+    page = pdf.addPage([PW, PH]);
+    y = TOP;
+    spaced(data.name, M, y, 7.5, bold, c.faint, 1.6);
+    y -= 26;
   };
 
-  const ensureSpace = (needed: number) => {
-    if (y - needed >= contentBottomY) return;
-    newPage();
-    page.drawText(`${data.name} - CV`, {
-      x: contentX,
-      y,
-      size: 10,
-      font: bold,
-      color: colors.muted,
+  const ensure = (needed: number) => {
+    if (y - needed < BOTTOM) newPage();
+  };
+
+  const rightText = (text: string, yy: number, size: number, font: PDFFont, color: ReturnType<typeof rgb>) => {
+    page.drawText(text, {
+      x: PW - M - font.widthOfTextAtSize(text, size),
+      y: yy,
+      size,
+      font,
+      color,
     });
-    y -= 16;
   };
 
-  const drawWrapped = (
-    text: string,
-    options?: {
-      x?: number;
-      width?: number;
-      size?: number;
-      lineHeight?: number;
-      font?: PDFFont;
-      color?: keyof typeof colors;
-    },
-  ) => {
-    const x = options?.x ?? contentX;
-    const width = options?.width ?? contentW;
-    const size = options?.size ?? 9.2;
-    const lineHeight = options?.lineHeight ?? size + 2.2;
-    const font = options?.font ?? regular;
-    const color = colors[options?.color ?? "text"];
-    const lines = wrapText(text, font, size, width);
+  const section = (label: string, firstBlockHeight: number) => {
+    ensure(firstBlockHeight + 24);
+    y -= 6;
+    page.drawLine({
+      start: { x: M, y },
+      end: { x: PW - M, y },
+      color: c.rule,
+      thickness: 0.6,
+    });
+    y -= 17;
+    spaced(label.toUpperCase(), M, y, 6.8, bold, c.muted, 1.5);
+  };
 
-    ensureSpace(lines.length * lineHeight + 2);
-    for (const line of lines) {
-      page.drawText(line, { x, y, size, font, color });
-      y -= lineHeight;
+  const paragraph = (text: string, size = 9, lh = 13.2, color = c.text, x = X, w = W) => {
+    for (const line of wrapText(text, regular, size, w)) {
+      page.drawText(line, { x, y, size, font: regular, color });
+      y -= lh;
     }
   };
 
-  const drawSectionTitle = (title: string) => {
-    ensureSpace(30);
-    page.drawText(title, {
-      x: contentX,
-      y,
-      size: 14.2,
-      font: bold,
-      color: colors.title,
-    });
-    y -= 7;
-    page.drawLine({
-      start: { x: contentX, y },
-      end: { x: contentX + contentW, y },
-      color: colors.line,
-      thickness: 1.2,
-    });
-    y -= 13;
-  };
-
-  const drawBullet = (text: string, size = 8.8) => {
-    const bulletX = contentX;
-    const textX = contentX + 10;
-    const width = contentW - 10;
-    const lines = wrapText(text, regular, size, width);
-    const lineHeight = size + 2;
-
-    ensureSpace(lines.length * lineHeight + 2);
-    lines.forEach((line, index) => {
-      if (index === 0) {
-        page.drawText("-", {
-          x: bulletX,
-          y,
-          size,
-          font: regular,
-          color: colors.text,
-        });
+  const bullets = (items: string[], size = 8.6, lh = 12) => {
+    for (const item of items) {
+      const lines = wrapText(item, regular, size, W - 11);
+      ensure(lines.length * lh);
+      page.drawText("–", { x: X, y, size, font: regular, color: c.faint });
+      for (const line of lines) {
+        page.drawText(line, { x: X + 11, y, size, font: regular, color: c.text });
+        y -= lh;
       }
-      page.drawText(line, {
-        x: textX,
-        y,
-        size,
-        font: regular,
-        color: colors.text,
-      });
-      y -= lineHeight;
-    });
+      y -= 2.2;
+    }
   };
 
-  drawPageFrame();
-
-  page.drawText(data.name, {
-    x: contentX,
-    y,
-    size: 21.5,
-    font: bold,
-    color: colors.title,
-  });
-  y -= 21;
-  page.drawText(data.role, {
-    x: contentX,
-    y,
-    size: 9.7,
-    font: bold,
-    color: colors.muted,
-  });
+  // ── Header ────────────────────────────────────────────────
+  spaced(data.name, M, y - 14, 25, regular, c.ink, 3.2);
+  y -= 36;
+  page.drawText(data.role, { x: M, y, size: 8.8, font: regular, color: c.muted });
+  y -= 15;
+  const contactLine = data.contact.join("   ·   ");
+  page.drawText(contactLine, { x: M, y, size: 8, font: regular, color: c.text });
   y -= 12;
 
-  const contactSlots = [contentX, contentX + 135, contentX + 280, contentX + 420];
-  data.contact.slice(0, 4).forEach((item, index) => {
-    page.drawText(item, {
-      x: contactSlots[index],
+  // ── Profile ───────────────────────────────────────────────
+  const summaryLines = wrapText(data.summary, regular, 9.2, W).length;
+  section(data.labels.summary, summaryLines * 13.4);
+  paragraph(data.summary, 9.2, 13.4, c.ink);
+  y -= 6;
+
+  // ── Experience ────────────────────────────────────────────
+  section(data.labels.experience, 60);
+  data.experience.forEach((job, i) => {
+    const firstBullet = wrapText(job.bullets[0], regular, 8.6, W - 11).length * 12;
+    const head = 14 + 12 + 4;
+    ensure(head + firstBullet + 6);
+    if (i > 0) y -= 8;
+    page.drawText(job.role, { x: X, y, size: 9.8, font: bold, color: c.ink });
+    rightText(job.period, y, 8, regular, c.muted);
+    y -= 12.5;
+    page.drawText(`${job.company}  ·  ${job.location}`, {
+      x: X,
       y,
-      size: 8,
-      font: bold,
-      color: colors.text,
-    });
-  });
-  y -= 20;
-
-  drawSectionTitle(data.labels.summary);
-  drawWrapped(data.summary, { size: 9.5, lineHeight: 11.8 });
-  y -= 5;
-
-  drawSectionTitle(data.labels.skills);
-  data.skills.forEach((group) => {
-    drawWrapped(`${group.category}:`, {
-      size: 9.1,
-      font: bold,
-      color: "title",
-      lineHeight: 11,
-    });
-    drawWrapped(group.items.join(", "), {
-      size: 8.8,
-      color: "text",
-      lineHeight: 10.8,
-    });
-    y -= 2;
-  });
-  y -= 3;
-
-  drawSectionTitle(data.labels.experience);
-  data.experience.forEach((job, index) => {
-    drawWrapped(job.role, { size: 10.5, font: bold, color: "title", lineHeight: 12.5 });
-    drawWrapped(job.company, { size: 9, font: bold, color: "muted", lineHeight: 10.8 });
-    drawWrapped(`${job.period}  |  ${job.location}`, {
       size: 8.2,
-      color: "muted",
-      lineHeight: 10.2,
+      font: regular,
+      color: c.muted,
     });
-    job.bullets.forEach((bullet) => drawBullet(bullet, 8.7));
-
-    if (index < data.experience.length - 1) {
-      ensureSpace(12);
-      page.drawLine({
-        start: { x: contentX, y: y + 2 },
-        end: { x: contentX + contentW, y: y + 2 },
-        color: colors.divider,
-        thickness: 0.8,
-      });
-      y -= 10;
-    } else {
-      y -= 5;
-    }
-  });
-
-  drawSectionTitle(data.labels.projects);
-  data.projects.forEach((project) => {
-    drawWrapped(`${project.name} | ${project.role}`, {
-      size: 10.1,
-      font: bold,
-      color: "title",
-      lineHeight: 12,
-    });
-    project.bullets.forEach((bullet) => drawBullet(bullet, 8.7));
-    y -= 4;
-  });
-
-  drawSectionTitle(data.labels.education);
-  data.education.forEach((item) => {
-    drawBullet(item, 8.8);
+    y -= 15;
+    bullets(job.bullets);
   });
   y -= 6;
 
-  drawSectionTitle(data.labels.achievements);
-  data.achievements.forEach((item) => {
-    drawBullet(item, 8.8);
+  // ── Skills ────────────────────────────────────────────────
+  const SKILL_LABEL_W = 108;
+  const skillsHeight = data.skills.reduce(
+    (h, g) =>
+      h + wrapText(g.items.join("  ·  "), regular, 8.6, W - SKILL_LABEL_W).length * 12 + 3,
+    0,
+  );
+  section(data.labels.skills, skillsHeight);
+  data.skills.forEach((group) => {
+    const lines = wrapText(group.items.join("  ·  "), regular, 8.6, W - SKILL_LABEL_W);
+    ensure(lines.length * 12);
+    page.drawText(group.category, { x: X, y, size: 8.4, font: bold, color: c.ink });
+    for (const line of lines) {
+      page.drawText(line, { x: X + SKILL_LABEL_W, y, size: 8.6, font: regular, color: c.text });
+      y -= 12;
+    }
+    y -= 3;
   });
+  y -= 4;
+
+  // ── Projects ──────────────────────────────────────────────
+  section(data.labels.projects, 60);
+  data.projects.forEach((project) => {
+    ensure(40);
+    page.drawText(project.name, { x: X, y, size: 9.8, font: bold, color: c.ink });
+    y -= 12.5;
+    page.drawText(project.role, { x: X, y, size: 8.2, font: regular, color: c.muted });
+    y -= 15;
+    bullets(project.bullets);
+  });
+  y -= 6;
+
+  // ── Education ─────────────────────────────────────────────
+  section(data.labels.education, 50);
+  data.education.forEach((item) => {
+    ensure(14);
+    const [title, issuer] = item.split(" | ");
+    page.drawText(title, { x: X, y, size: 8.8, font: bold, color: c.ink });
+    if (issuer) rightText(issuer, y, 8, regular, c.muted);
+    y -= 14;
+  });
+  y -= 6;
+
+  // ── Highlights ────────────────────────────────────────────
+  section(data.labels.achievements, 40);
+  bullets(data.achievements, 8.8, 12.4);
+
+  // page numbers when multi-page
+  const pages = pdf.getPages();
+  if (pages.length > 1) {
+    pages.forEach((p, i) => {
+      const label = `${i + 1} / ${pages.length}`;
+      p.drawText(label, {
+        x: PW - M - regular.widthOfTextAtSize(label, 7),
+        y: 30,
+        size: 7,
+        font: regular,
+        color: c.faint,
+      });
+    });
+  }
 
   const bytes = await pdf.save();
   const filename = `Manu-de-Quevedo-CV-${locale}.pdf`;
