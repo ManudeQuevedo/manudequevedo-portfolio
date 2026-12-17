@@ -19,19 +19,21 @@ export const MARQUEE_ROW_TWO = [
   "/projects/marquee/noctra-thesis.webp",
 ];
 
-export interface LandingImage {
-  src: string;
-  position?: string;
-}
+export type LocalizedValue = { es: string; en: string };
 
 export interface LandingProject {
   slug: string;
   name: string;
   category: "client" | "own" | "product";
-  // [small top, small bottom, main]. The small ones are 840px thumbnails, the main one is 1280px.
-  images: [LandingImage, LandingImage, LandingImage];
-  link: string | null;
+  // Screenshot (1280x800) and live URL in each locale, so the portfolio shows the site in the visitor's language.
+  image: LocalizedValue;
+  link: LocalizedValue;
 }
+
+const card = (name: string): LocalizedValue => ({
+  es: `/projects/card/${name}-hero.webp`,
+  en: `/projects/card/${name}-hero-en.webp`,
+});
 
 // Curated list for the portfolio: five client projects (Woodax Design and its CNC site count as one) plus my own studio.
 export const LANDING_PROJECTS: LandingProject[] = [
@@ -39,50 +41,43 @@ export const LANDING_PROJECTS: LandingProject[] = [
     slug: "bridge-capital",
     name: "Bridge Capital",
     category: "client",
-    images: [
-      { src: "/projects/marquee/bridge-calculator.webp", position: "center" },
-      { src: "/projects/marquee/bridge-services.webp", position: "center" },
-      { src: "/projects/card/bridge-hero.webp", position: "center" },
-    ],
-    link: "https://bridgecapital.mx",
+    // The live site is Spanish-only for now, so both locales use the Spanish capture.
+    image: { es: "/projects/card/bridge-hero.webp", en: "/projects/card/bridge-hero.webp" },
+    link: { es: "https://bridgecapital.mx", en: "https://bridgecapital.mx" },
   },
   {
     slug: "woodax-design",
     name: "Woodax Design",
     category: "client",
-    images: [
-      { src: "/projects/marquee/woodax-recent.webp", position: "center" },
-      { src: "/projects/marquee/woodax-gallery.webp", position: "center" },
-      { src: "/projects/card/woodax-hero.webp", position: "center" },
-    ],
-    link: "https://woodax.design",
+    image: card("woodax"),
+    link: { es: "https://woodax.design", en: "https://woodax.design/en" },
   },
   {
     slug: "4all",
     name: "4all",
     category: "client",
-    images: [{ src: "/projects/card/4all-hero.webp", position: "center" }, { src: "/projects/card/4all-hero.webp", position: "center" }, { src: "/projects/card/4all-hero.webp", position: "center" }],
-    link: "https://4all.life",
+    image: card("4all"),
+    link: { es: "https://www.4all.life/es", en: "https://www.4all.life/en" },
   },
   {
     slug: "dyma-group",
     name: "Dyma Group",
     category: "client",
-    images: [{ src: "/projects/card/dyma-hero.webp", position: "center" }, { src: "/projects/card/dyma-hero.webp", position: "center" }, { src: "/projects/card/dyma-hero.webp", position: "center" }],
-    link: "https://dymagroup.com.mx",
+    image: card("dyma"),
+    link: { es: "https://dymagroup.com.mx/es", en: "https://dymagroup.com.mx/en" },
   },
   {
     slug: "clover-and-tread",
     name: "Clover & Tread",
     category: "client",
-    images: [{ src: "/projects/card/clover-hero.webp", position: "center" }, { src: "/projects/card/clover-hero.webp", position: "center" }, { src: "/projects/card/clover-hero.webp", position: "center" }],
-    link: "https://cloverandtread.com",
+    image: card("clover"),
+    link: { es: "https://www.cloverandtread.com/es", en: "https://www.cloverandtread.com/en" },
   },
   {
     slug: "noctra-studio",
     name: "Noctra Studio",
     category: "own",
-    images: [{ src: "/projects/card/noctra-hero.webp", position: "center" }, { src: "/projects/card/noctra-hero.webp", position: "center" }, { src: "/projects/card/noctra-hero.webp", position: "center" }],
-    link: "https://noctra.studio",
+    image: card("noctra"),
+    link: { es: "https://www.noctra.studio/es", en: "https://www.noctra.studio/en" },
   },
 ];

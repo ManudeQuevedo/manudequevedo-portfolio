@@ -1,9 +1,10 @@
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { LANDING_PROJECTS } from "@/lib/landing";
 import { Section } from "./Section";
 
 // Projects is an editorial list: one row per project, thumbnail on the right, whole row is the link.
 export async function Projects() {
+  const locale = (await getLocale()) === "en" ? "en" : "es";
   const t = await getTranslations("site.projects");
   const cat = await getTranslations("landing.projects.categories");
 
@@ -23,12 +24,12 @@ export async function Projects() {
                 </span>
                 <span className="mt-4 flex items-center gap-4 font-data text-xs text-site-dim">
                   <span>{cat(p.category)}</span>
-                  {p.link ? <span className="group-hover:text-site-text">{t("visit")} ↗</span> : null}
+                  <span className="group-hover:text-site-text">{t("visit")} ↗</span>
                 </span>
               </span>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={p.images[2].src}
+                src={p.image[locale]}
                 alt=""
                 loading="lazy"
                 className="hidden aspect-[16/10] w-[220px] rounded-[4px] border border-site-line object-cover opacity-70 grayscale transition duration-300 group-hover:opacity-100 group-hover:grayscale-0 md:block"
@@ -39,13 +40,9 @@ export async function Projects() {
             "group grid grid-cols-[32px_1fr] gap-x-4 border-b border-site-line py-8 md:grid-cols-[48px_1fr_220px] md:gap-x-8";
           return (
             <li key={p.slug}>
-              {p.link ? (
-                <a href={p.link} target="_blank" rel="noopener noreferrer" className={cls}>
-                  {row}
-                </a>
-              ) : (
-                <div className={cls}>{row}</div>
-              )}
+              <a href={p.link[locale]} target="_blank" rel="noopener noreferrer" className={cls}>
+                {row}
+              </a>
             </li>
           );
         })}
