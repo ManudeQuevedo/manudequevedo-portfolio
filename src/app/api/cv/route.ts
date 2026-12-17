@@ -188,6 +188,11 @@ const RESUME: Record<Locale, ResumeContent> = {
         role: "Website redesign",
         bullets: ["Full website redesign for a marketing agency in Querétaro."],
       },
+      {
+        name: "Noctra Studio",
+        role: "Own studio (founder)",
+        bullets: ["Brand, website and in-house tools for my web studio serving businesses in LATAM."],
+      },
     ],
     education: [
       "ServiceNow Certified System Administrator (CSA) | ServiceNow",
@@ -333,6 +338,11 @@ const RESUME: Record<Locale, ResumeContent> = {
         name: "Clover & Tread",
         role: "Rediseño de sitio web",
         bullets: ["Rediseño completo del sitio web de una agencia de marketing en Querétaro."],
+      },
+      {
+        name: "Noctra Studio",
+        role: "Estudio propio (fundador)",
+        bullets: ["Marca, sitio web y herramientas internas de mi estudio web para negocios en LATAM."],
       },
     ],
     education: [

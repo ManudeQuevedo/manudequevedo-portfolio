@@ -33,7 +33,7 @@ export interface LandingProject {
   link: string | null;
 }
 
-// Curated list for the portfolio: five client projects (Woodax Design and its CNC site count as one).
+// Curated list for the portfolio: five client projects (Woodax Design and its CNC site count as one) plus my own studio.
 export const LANDING_PROJECTS: LandingProject[] = [
   {
     slug: "bridge-capital",
@@ -77,5 +77,12 @@ export const LANDING_PROJECTS: LandingProject[] = [
     category: "client",
     images: [{ src: "/projects/card/clover-hero.webp", position: "center" }, { src: "/projects/card/clover-hero.webp", position: "center" }, { src: "/projects/card/clover-hero.webp", position: "center" }],
     link: "https://cloverandtread.com",
+  },
+  {
+    slug: "noctra-studio",
+    name: "Noctra Studio",
+    category: "own",
+    images: [{ src: "/projects/card/noctra-hero.webp", position: "center" }, { src: "/projects/card/noctra-hero.webp", position: "center" }, { src: "/projects/card/noctra-hero.webp", position: "center" }],
+    link: "https://noctra.studio",
   },
 ];

@@ -799,14 +799,15 @@
     "projects": {
       "label": "Proyectos",
       "title": "Trabajo entregado.",
-      "intro": "Cinco proyectos reales, en producción.",
+      "intro": "Seis proyectos reales, en producción.",
       "visit": "Ver sitio",
       "items": {
         "bridge-capital": "Sitio bilingüe para una asesoría de inversiones. Entregado en 3 semanas.",
         "woodax-design": "Sitio de marca y catálogo para carpintería a medida, más el sitio de su servicio de corte CNC (cnc.woodax.design).",
         "4all": "Rediseño de marca y de sitio web, más plantillas de correo personalizadas.",
         "dyma-group": "Rediseño del sitio con un stack moderno y renders interactivos.",
-        "clover-and-tread": "Rediseño completo del sitio web de una agencia de marketing."
+        "clover-and-tread": "Rediseño completo del sitio web de una agencia de marketing.",
+        "noctra-studio": "Mi estudio: sitio, marca y herramientas internas."
       }
     },
     "studio": {
