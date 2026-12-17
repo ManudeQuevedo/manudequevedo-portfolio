@@ -799,13 +799,14 @@
     "projects": {
       "label": "Projects",
       "title": "Shipped work.",
-      "intro": "A short selection of real projects.",
+      "intro": "Five real projects, in production.",
       "visit": "Visit site",
       "items": {
         "bridge-capital": "Bilingual site for an investment advisory firm. Delivered in 3 weeks.",
-        "woodax-design": "Brand and catalog site for custom carpentry, with zero layout shift.",
-        "cnc-woodax": "Site for the same client's CNC cutting service.",
-        "noctra-studio": "My studio: site, brand and internal tools."
+        "woodax-design": "Brand and catalog site for custom carpentry, plus the site for its CNC cutting service (cnc.woodax.design).",
+        "4all": "Brand and website redesign, plus custom email templates.",
+        "dyma-group": "Site redesign on a modern stack, with interactive renders.",
+        "clover-and-tread": "Full website redesign for a marketing agency."
       }
     },
     "studio": {

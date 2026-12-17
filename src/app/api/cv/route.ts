@@ -168,6 +168,26 @@ const RESUME: Record<Locale, ResumeContent> = {
           "Implemented serverless lead capture with Resend and Vercel Functions for scalable communication.",
         ],
       },
+      {
+        name: "Woodax Design",
+        role: "Brand, catalog site and CNC service site",
+        bullets: ["Brand and catalog site for custom carpentry, plus a dedicated site for its CNC cutting service."],
+      },
+      {
+        name: "4all",
+        role: "Brand & website redesign",
+        bullets: ["Redesigned the brand and website, and built custom email templates."],
+      },
+      {
+        name: "Dyma Group",
+        role: "Website redesign",
+        bullets: ["Redesigned the site on a modern stack, with interactive renders."],
+      },
+      {
+        name: "Clover & Tread",
+        role: "Website redesign",
+        bullets: ["Full website redesign for a marketing agency in Querétaro."],
+      },
     ],
     education: [
       "ServiceNow Certified System Administrator (CSA) | ServiceNow",
@@ -293,6 +313,26 @@ const RESUME: Record<Locale, ResumeContent> = {
           "Integré generación de PDF en el navegador para exportar proyecciones financieras personalizadas.",
           "Implementé captura de leads serverless con Resend y Vercel Functions.",
         ],
+      },
+      {
+        name: "Woodax Design",
+        role: "Marca, sitio de catálogo y sitio de servicio CNC",
+        bullets: ["Sitio de marca y catálogo para carpintería a medida, más un sitio dedicado a su servicio de corte CNC."],
+      },
+      {
+        name: "4all",
+        role: "Rediseño de marca y sitio web",
+        bullets: ["Rediseñé la marca y el sitio web, y construí plantillas de correo personalizadas."],
+      },
+      {
+        name: "Dyma Group",
+        role: "Rediseño de sitio web",
+        bullets: ["Rediseñé el sitio con un stack moderno y renders interactivos."],
+      },
+      {
+        name: "Clover & Tread",
+        role: "Rediseño de sitio web",
+        bullets: ["Rediseño completo del sitio web de una agencia de marketing en Querétaro."],
       },
     ],
     education: [
@@ -498,8 +538,9 @@ export async function GET(request: NextRequest) {
 
   // ── Projects ──────────────────────────────────────────────
   section(data.labels.projects, 60);
-  data.projects.forEach((project) => {
-    ensure(40);
+  data.projects.forEach((project, i) => {
+    ensure(48);
+    if (i > 0) y -= 8;
     page.drawText(project.name, { x: X, y, size: 9.8, font: bold, color: c.ink });
     y -= 12.5;
     page.drawText(project.role, { x: X, y, size: 8.2, font: regular, color: c.muted });

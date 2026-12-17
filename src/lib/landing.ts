@@ -33,6 +33,7 @@ export interface LandingProject {
   link: string | null;
 }
 
+// Curated list for the portfolio: five client projects (Woodax Design and its CNC site count as one).
 export const LANDING_PROJECTS: LandingProject[] = [
   {
     slug: "bridge-capital",
@@ -57,25 +58,24 @@ export const LANDING_PROJECTS: LandingProject[] = [
     link: "https://woodax.design",
   },
   {
-    slug: "cnc-woodax",
-    name: "CNC by Woodax Design",
-    category: "product",
-    images: [
-      { src: "/projects/marquee/cnc-machine.webp", position: "center" },
-      { src: "/projects/marquee/cnc-materials.webp", position: "center" },
-      { src: "/projects/card/cnc-hero.webp", position: "center" },
-    ],
-    link: "https://cnc.woodax.design",
+    slug: "4all",
+    name: "4all",
+    category: "client",
+    images: [{ src: "/projects/card/4all-hero.webp", position: "center" }, { src: "/projects/card/4all-hero.webp", position: "center" }, { src: "/projects/card/4all-hero.webp", position: "center" }],
+    link: "https://4all.life",
   },
   {
-    slug: "noctra-studio",
-    name: "Noctra Studio",
-    category: "own",
-    images: [
-      { src: "/projects/marquee/noctra-ops.webp", position: "center" },
-      { src: "/projects/marquee/noctra-thesis.webp", position: "center" },
-      { src: "/projects/card/noctra-hero.webp", position: "center" },
-    ],
-    link: "https://noctra.studio",
+    slug: "dyma-group",
+    name: "Dyma Group",
+    category: "client",
+    images: [{ src: "/projects/card/dyma-hero.webp", position: "center" }, { src: "/projects/card/dyma-hero.webp", position: "center" }, { src: "/projects/card/dyma-hero.webp", position: "center" }],
+    link: "https://dymagroup.com.mx",
+  },
+  {
+    slug: "clover-and-tread",
+    name: "Clover & Tread",
+    category: "client",
+    images: [{ src: "/projects/card/clover-hero.webp", position: "center" }, { src: "/projects/card/clover-hero.webp", position: "center" }, { src: "/projects/card/clover-hero.webp", position: "center" }],
+    link: "https://cloverandtread.com",
   },
 ];
