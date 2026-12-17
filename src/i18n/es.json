@@ -105,7 +105,7 @@
         "role": "Software Engineer · AppBank (GSAM)",
         "employmentType": "Full-time",
         "period": "Abr 2026 - Presente",
-        "location": "Querétaro, México · Remote",
+        "location": "Querétaro, México · Remoto",
         "description": "Software Engineer en la división AppBank de Goldman Sachs Asset Management (GSAM), manteniendo las aplicaciones internas de la firma confiables, seguras y rápidas de liberar, desde debuggear problemas en producción hasta automatizar lo que nadie debería hacer dos veces.",
         "highlight": "Convierto trabajo operativo repetitivo en automatizaciones con agentes de IA, para que el equipo dedique su tiempo a ingeniería y no a tareas manuales.",
         "details": [
@@ -132,7 +132,7 @@
         "role": "UI Developer",
         "employmentType": "Full-time",
         "period": "Abr 2023 - Abr 2026 · 3 años",
-        "location": "Querétaro, Mexico · Remote",
+        "location": "Querétaro, México · Remoto",
         "description": "Mientras mi rol evolucionaba para apoyar al equipo de Publishing en una migración de AEM a gran escala, actué como puente técnico principal entre contenido y desarrollo.",
         "highlight": "Diseñé e implementé desde cero un programa de onboarding y mentoría: documentación técnica y guías que redujeron el ramp-up y los errores recurrentes.",
         "details": [
@@ -154,7 +154,7 @@
         "role": "Software Engineer / ServiceNow Developer",
         "employmentType": "Full-time",
         "period": "Sep 2019 - Abr 2023 · 3 años 8 meses",
-        "location": "Mexico · Hybrid",
+        "location": "México · Híbrido",
         "description": "Colaboré en la migración de la aplicación de T-Mobile de AngularJS a Angular 7, luego expandí mi rol hacia ServiceNow en flujos de DevOps y monitoreo.",
         "highlight": "Lideré respuesta de incidentes en producción: análisis de causa raíz, coordinación cross-team y mantenimiento de alta disponibilidad.",
         "details": [
@@ -176,7 +176,7 @@
         "role": "Software Engineer (Proyecto de corto plazo)",
         "employmentType": "Seasonal",
         "period": "Abr 2019 - Ago 2019 · 5 meses",
-        "location": "Querétaro, Mexico · Remote",
+        "location": "Querétaro, México · Remoto",
         "description": "Me uní a Quiubas Mobile antes de su adquisición por Twilio. Contribuí al equipo frontend que reescribió todo el código cliente de AngularJS a React.js puro.",
         "highlight": "Construí componentes funcionales con Hooks API y dejé una base frontend más limpia y testeable, entregado durante la adquisición, sin regresiones.",
         "details": [
@@ -196,7 +196,7 @@
         "company": "Linio Group",
         "role": "Web Content Specialist",
         "period": "May 2017 - Mar 2019 · 1 año 11 meses",
-        "location": "Mexico City, Mexico · Hybrid",
+        "location": "Ciudad de México, México · Híbrido",
         "description": "Donde descubrí la ingeniería de software. Fui más allá del content management hacia tooling interno y mejoras de proceso para una plataforma con millones de usuarios.",
         "highlight": "Construí una herramienta interna de generación de emails con Twig (PHP) mientras gestionaba contenido web multirregional.",
         "details": [
