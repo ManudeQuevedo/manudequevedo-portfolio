@@ -58,7 +58,7 @@
       },
       {
         "number": "03",
-        "title": "Me dueño del problema, no de la tarea.",
+        "title": "Soy dueño del problema, no de la tarea.",
         "body": "No delego tareas pasivamente. Tomo problemas, desaparezco un rato y regreso con algo mejor de lo que me pidieron."
       }
     ]
@@ -87,9 +87,9 @@
         "description": "Estudio digital con mentalidad de ingeniería, con base en Querétaro. Branding, websites, SEO, GEO (visibilidad en respuestas de IA como ChatGPT) y automatización, más software propio, para negocios en LATAM que quieren crecer con estructura.",
         "highlight": "Un proyecto entregado (Woodax Design) y tres más en progreso. En paralelo a los proyectos de clientes, desarrollo in-house un ecosistema de herramientas que elimina la fricción entre la agencia y sus clientes.",
         "details": [
-          "Noctra Discovery: Plataforma dinámica de formularios de discovery que los clientes pueden llenar desde cualquier dispositivo. Elimina el flujo roto de descargar, editar en Word, guardar y reenviar, reduciendo duplicidad, demoras y errores en la etapa más crítica del proyecto.",
-          "Noctra Ops: Sistema interno para la generación dinámica de propuestas, contratos y actas de cancelación (antes y durante el desarrollo). Todo apegado a marco legal, diseñado para brindar seguridad y confianza al cliente desde el primer documento. Release estimado: Q2 2027.",
-          "Noctra Forge (CRM con IA Nativa): CRM construido desde cero tomando los pain points reales de HubSpot y Pipedrive. La IA no es un add-on: está integrada en el flujo de trabajo. Adaptable a cada tipo de cliente, con curva de aprendizaje mínima. Release estimado: Q1 2027."
+          "Noctra Ops: La central de las empresas para manejar su flujo de ventas y también entender cómo se ve su página web en internet y qué mejorar, sin múltiples suscripciones ni complejidad innecesaria en el negocio. Cubre desde formularios de discovery que se llenan desde cualquier dispositivo hasta la generación dinámica de propuestas, contratos y actas de cancelación, todo apegado a marco legal. Release estimado: Q1 2027.",
+          "Noctra Brand: Crea brand guidelines y los despliega en una URL para verlos de forma dinámica, en lugar de un PDF plano.",
+          "Noctra Cal: Servicio de agendado con la misma funcionalidad de Calendly o Cal.com, incluido sin costo adicional ni suscripción para los clientes que trabajan con nosotros."
         ],
         "tags": [
           "Next.js",
@@ -688,13 +688,143 @@
       "title": "Experiencia"
     },
     "meta": {
-      "title": "Manu de Quevedo | Frontend Engineer & UI Architect",
-      "description": "Frontend engineer que construye interfaces rápidas, seguras y que no se olvidan. Fundador de Noctra Studio, en Querétaro, para negocios en LATAM.",
-      "ogAlt": "Manu de Quevedo, Frontend Engineer"
+      "title": "Manu de Quevedo | Ingeniero de software y fundador de Noctra Studio",
+      "description": "Ingeniero de software en Querétaro. Mi trayectoria, mi stack, mis metas y los proyectos que he entregado. Colaboraciones a través de Noctra Studio.",
+      "ogAlt": "Manu de Quevedo, ingeniero de software"
     },
     "a11y": {
       "mainNav": "Navegación principal",
       "language": "Idioma"
+    }
+  },
+  "site": {
+    "nav": {
+      "profile": "Perfil",
+      "journey": "Trayectoria",
+      "stack": "Stack",
+      "goals": "Metas",
+      "projects": "Proyectos"
+    },
+    "header": {
+      "cta": "Noctra Studio",
+      "menu": "Secciones",
+      "theme": "Cambiar tema claro/oscuro"
+    },
+    "hero": {
+      "eyebrow": "Querétaro, México",
+      "title": "Hola, soy Manu.",
+      "arc": "Empecé subiendo contenido a un sitio web. Hoy construyo sistemas en Goldman Sachs y dirijo mi propio estudio.",
+      "cta": "Empieza por el principio",
+      "alt": "Retrato de Manu de Quevedo"
+    },
+    "profile": {
+      "label": "Perfil",
+      "title": "Sobrio por diseño. Ambicioso por método.",
+      "intro": "Prefiero que el trabajo hable. Estas son las reglas con las que lo hago.",
+      "principles": [
+        {
+          "number": "01",
+          "title": "Los detalles no son extra. Son el producto.",
+          "body": "Ese último 10% es lo que separa a una buena UI de una que se recuerda. No me detengo en lo funcional, me detengo en lo correcto."
+        },
+        {
+          "number": "02",
+          "title": "Seguridad por defecto, no por checklist.",
+          "body": "Construyo con OWASP, RLS y rate-limiting desde el inicio. Una interfaz hermosa que expone datos no es un producto, es un riesgo."
+        },
+        {
+          "number": "03",
+          "title": "Soy dueño del problema, no de la tarea.",
+          "body": "No delego tareas pasivamente. Tomo problemas, desaparezco un rato y regreso con algo mejor de lo que me pidieron."
+        },
+        {
+          "number": "04",
+          "title": "Resultados antes que ruido.",
+          "body": "Mido lo que entrego. Si algo solo luce bien pero no mejora una métrica o la vida de quien lo usa, lo replanteo."
+        }
+      ]
+    },
+    "journey": {
+      "label": "Trayectoria",
+      "title": "El camino hasta aquí.",
+      "open": "Detalle",
+      "close": "Cerrar",
+      "founder": "Fundador"
+    },
+    "stack": {
+      "label": "Conocimiento",
+      "title": "Lo que sé, lo que estoy aprendiendo y hacia dónde apunto.",
+      "intro": "Sin barras de nivel: un nivel autoasignado no valida nada. Aquí va lo que he usado de verdad, lo que estoy construyendo ahora y cómo me mantengo al día.",
+      "known": "Lo que sé",
+      "learning": "Estoy aprendiendo",
+      "next": "Hacia dónde apunto",
+      "categories": {
+        "frontend": "Frontend",
+        "ai": "IA y agentes",
+        "cloud": "Cloud y datos",
+        "security": "Seguridad",
+        "tools": "Herramientas"
+      },
+      "nextItems": [
+        "De automatizar tareas con IA a diseñar flujos con agentes confiables y medibles.",
+        "Cloud, observabilidad y arquitectura: pasar de frontend engineer a arquitecto de sistemas.",
+        "Construir productos propios con IA en el centro."
+      ]
+    },
+    "goals": {
+      "label": "Metas",
+      "title": "Hacia dónde voy.",
+      "intro": "Lo que persigo, con horizonte. Lo reviso cada año y lo ajusto sin drama.",
+      "short": {
+        "title": "Corto plazo",
+        "horizon": "Próximos 12 meses",
+        "items": [
+          "Entregar los proyectos en curso de Noctra Studio y lanzar Noctra Ops, Noctra Brand y Noctra Cal.",
+          "Profundizar en ingeniería de sistemas: cloud, observabilidad y arquitectura, desde el trabajo diario en Goldman Sachs.",
+          "Pasar de automatizar tareas con IA a diseñar flujos con agentes confiables y medibles.",
+          "Seguir mentoreando a otros desarrolladores que están empezando."
+        ]
+      },
+      "long": {
+        "title": "Largo plazo",
+        "horizon": "3 a 5 años",
+        "items": [
+          "Consolidar Noctra Studio como estudio de producto de referencia para negocios en LATAM, con software propio y recurrente.",
+          "Evolucionar de frontend engineer a arquitecto de sistemas, capaz de diseñar plataformas completas de punta a punta.",
+          "Construir productos propios con IA nativa, no como complemento.",
+          "Compartir lo que aprendo: escribir, mentorear y abrir parte del trabajo."
+        ]
+      }
+    },
+    "projects": {
+      "label": "Proyectos",
+      "title": "Trabajo entregado.",
+      "intro": "Seis proyectos reales, en producción.",
+      "visit": "Ver sitio",
+      "items": {
+        "bridge-capital": "Sitio bilingüe para una asesoría de inversiones. Entregado en 3 semanas.",
+        "woodax-design": "Sitio de marca y catálogo para carpintería a medida, más el sitio de su servicio de corte CNC (cnc.woodax.design).",
+        "4all": "Rediseño de marca y de sitio web, más plantillas de correo personalizadas.",
+        "dyma-group": "Rediseño del sitio con un stack moderno y renders interactivos.",
+        "clover-and-tread": "Rediseño completo del sitio web de una agencia de marketing.",
+        "noctra-studio": "Mi estudio: sitio, marca y herramientas internas."
+      }
+    },
+    "studio": {
+      "label": "Colaboraciones",
+      "title": "¿Quieres trabajar conmigo? Empieza por Noctra Studio.",
+      "body": "Los proyectos para clientes pasan por mi estudio: propuesta por escrito, entrega clara y acompañamiento mensual. Este sitio es mi registro profesional; Noctra es donde se contrata.",
+      "cta": "Ir a noctra.studio",
+      "servicesLabel": "Qué hago"
+    },
+    "contact": {
+      "label": "Contacto",
+      "title": "Para conversar sobre ingeniería, mentoría o ideas, escríbeme.",
+      "body": "Para proyectos de negocio, el camino es Noctra Studio. Para todo lo demás, aquí estoy.",
+      "email": "Email",
+      "linkedin": "LinkedIn",
+      "cv": "Descargar CV",
+      "rights": "© 2026 Manu de Quevedo · Querétaro, México"
     }
   }
 }

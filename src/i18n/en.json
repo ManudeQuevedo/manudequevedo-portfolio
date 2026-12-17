@@ -87,9 +87,9 @@
         "description": "Digital studio with an engineering mindset, based in Querétaro. Branding, websites, SEO, GEO (visibility in AI answers like ChatGPT) and automation, plus in-house software, for businesses across LATAM that want to grow with structure.",
         "highlight": "One project delivered (Woodax Design) and three more in progress. Alongside client work, I'm building an in-house tooling ecosystem that removes friction between the agency and its clients.",
         "details": [
-          "Noctra Discovery: A dynamic discovery form platform clients can fill from any device. Replaces the broken download-edit-save-reattach workflow, reducing duplication, delays, and errors at the most critical stage of a project.",
-          "Noctra Ops: An internal system for dynamically generating proposals, contracts, and cancellation agreements (before and during development). Legally grounded, designed to give clients security and confidence from the first document. Estimated release: Q2 2027.",
-          "Noctra Forge (Native AI CRM): A CRM built from scratch using real pain points from HubSpot and Pipedrive as reference. AI is native to the workflow, not bolted on. Adaptable to each client type, minimal learning curve. Estimated release: Q1 2027."
+          "Noctra Ops: The hub businesses use to manage their sales flow and also understand how their website looks on the internet and what to improve, without multiple subscriptions or unnecessary complexity. It covers everything from discovery forms clients fill in from any device to dynamic generation of proposals, contracts and cancellation records, all within the legal framework. Estimated release: Q1 2027.",
+          "Noctra Brand: Creates brand guidelines and deploys them to a URL so they can be explored dynamically, instead of a flat PDF.",
+          "Noctra Cal: A scheduling service with the same functionality as Calendly or Cal.com, included at no extra cost and with no subscription for clients who work with us."
         ],
         "tags": [
           "Next.js",
@@ -688,13 +688,143 @@
       "title": "Experience"
     },
     "meta": {
-      "title": "Manu de Quevedo | Frontend Engineer & UI Architect",
-      "description": "Frontend engineer crafting fast, secure and unforgettable interfaces. Founder of Noctra Studio, based in Querétaro, working with businesses across LATAM.",
-      "ogAlt": "Manu de Quevedo, Frontend Engineer"
+      "title": "Manu de Quevedo | Software engineer and founder of Noctra Studio",
+      "description": "Software engineer in Querétaro. My journey, stack, goals and shipped projects. Collaborations go through Noctra Studio.",
+      "ogAlt": "Manu de Quevedo, software engineer"
     },
     "a11y": {
       "mainNav": "Main navigation",
       "language": "Language"
+    }
+  },
+  "site": {
+    "nav": {
+      "profile": "Profile",
+      "journey": "Journey",
+      "stack": "Stack",
+      "goals": "Goals",
+      "projects": "Projects"
+    },
+    "header": {
+      "cta": "Noctra Studio",
+      "menu": "Sections",
+      "theme": "Switch light/dark theme"
+    },
+    "hero": {
+      "eyebrow": "Querétaro, Mexico",
+      "title": "Hi, I'm Manu.",
+      "arc": "I started out uploading content to a website. Today I build systems at Goldman Sachs and run my own studio.",
+      "cta": "Start from the beginning",
+      "alt": "Portrait of Manu de Quevedo"
+    },
+    "profile": {
+      "label": "Profile",
+      "title": "Sober by design. Ambitious by method.",
+      "intro": "I'd rather let the work speak. These are the rules I do it by.",
+      "principles": [
+        {
+          "number": "01",
+          "title": "Details aren't extra. They're the product.",
+          "body": "The last 10% is what separates a good UI from one that gets remembered. I don't stop at functional. I stop at right."
+        },
+        {
+          "number": "02",
+          "title": "Security by default, not by checklist.",
+          "body": "I build with OWASP, RLS, and rate-limiting from the start. A beautiful interface that leaks data is a liability, not a product."
+        },
+        {
+          "number": "03",
+          "title": "I own the problem, not just the task.",
+          "body": "I don't hand off tasks. I take problems, disappear for a while, and return with something better than what was asked for."
+        },
+        {
+          "number": "04",
+          "title": "Results over noise.",
+          "body": "I measure what I ship. If something only looks good but doesn't move a metric or help the person using it, I rethink it."
+        }
+      ]
+    },
+    "journey": {
+      "label": "Journey",
+      "title": "The road so far.",
+      "open": "Details",
+      "close": "Close",
+      "founder": "Founder"
+    },
+    "stack": {
+      "label": "Knowledge",
+      "title": "What I know, what I'm learning, and where I'm aiming.",
+      "intro": "No level bars: a self-assigned level validates nothing. This is what I've actually used, what I'm building toward now, and how I keep up with the changes.",
+      "known": "What I know",
+      "learning": "Learning now",
+      "next": "Where I'm aiming",
+      "categories": {
+        "frontend": "Frontend",
+        "ai": "AI & agents",
+        "cloud": "Cloud & data",
+        "security": "Security",
+        "tools": "Tooling"
+      },
+      "nextItems": [
+        "From automating tasks with AI to designing reliable, measurable agent workflows.",
+        "Cloud, observability and architecture: growing from frontend engineer into systems architect.",
+        "Build my own products with AI at the core."
+      ]
+    },
+    "goals": {
+      "label": "Goals",
+      "title": "Where I'm headed.",
+      "intro": "What I'm after, with a horizon. I review it every year and adjust without drama.",
+      "short": {
+        "title": "Short term",
+        "horizon": "Next 12 months",
+        "items": [
+          "Deliver Noctra Studio's current projects and launch Noctra Ops, Noctra Brand and Noctra Cal.",
+          "Go deeper on systems engineering: cloud, observability and architecture, from my daily work at Goldman Sachs.",
+          "Move from automating tasks with AI to designing reliable, measurable agent workflows.",
+          "Keep mentoring developers who are just starting out."
+        ]
+      },
+      "long": {
+        "title": "Long term",
+        "horizon": "3 to 5 years",
+        "items": [
+          "Make Noctra Studio a reference product studio for businesses in LATAM, with recurring in-house software.",
+          "Grow from frontend engineer into a systems architect who can design full platforms end to end.",
+          "Build my own AI-native products, with AI at the core instead of as an add-on.",
+          "Share what I learn: write, mentor and open up part of my work."
+        ]
+      }
+    },
+    "projects": {
+      "label": "Projects",
+      "title": "Shipped work.",
+      "intro": "Six real projects, in production.",
+      "visit": "Visit site",
+      "items": {
+        "bridge-capital": "Bilingual site for an investment advisory firm. Delivered in 3 weeks.",
+        "woodax-design": "Brand and catalog site for custom carpentry, plus the site for its CNC cutting service (cnc.woodax.design).",
+        "4all": "Brand and website redesign, plus custom email templates.",
+        "dyma-group": "Site redesign on a modern stack, with interactive renders.",
+        "clover-and-tread": "Full website redesign for a marketing agency.",
+        "noctra-studio": "My studio: site, brand and internal tools."
+      }
+    },
+    "studio": {
+      "label": "Collaborations",
+      "title": "Want to work with me? Start with Noctra Studio.",
+      "body": "Client projects go through my studio: written proposal, clear delivery and monthly follow-up. This site is my professional record; Noctra is where you hire.",
+      "cta": "Go to noctra.studio",
+      "servicesLabel": "What I do"
+    },
+    "contact": {
+      "label": "Contact",
+      "title": "To talk engineering, mentoring or ideas, write to me.",
+      "body": "For business projects, the path is Noctra Studio. For everything else, I'm here.",
+      "email": "Email",
+      "linkedin": "LinkedIn",
+      "cv": "Download CV",
+      "rights": "© 2026 Manu de Quevedo · Querétaro, Mexico"
     }
   }
 }

@@ -1,7 +1,23 @@
-@import url('https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap');
+@import url('https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=satoshi@400,500,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&display=swap');
 @import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Site colours resolve through variables so the light/dark switch is a single class on <html>. */
+@theme inline {
+  --color-site-bg: var(--site-bg);
+  --color-site-surface: var(--site-surface);
+  --color-site-line: var(--site-line);
+  --color-site-text: var(--site-text);
+  --color-site-muted: var(--site-muted);
+  --color-site-dim: var(--site-dim);
+  --color-site-accent: var(--site-accent);
+  --color-site-on-accent: var(--site-on-accent);
+  --color-site-studio: var(--site-studio);
+  --color-site-studio-text: var(--site-studio-text);
+}
 
 @theme {
   --color-brand: #FF6B00;
@@ -15,6 +31,10 @@
   --spacing-section-desktop: 128px;
   --spacing-section-mobile: 80px;
   --spacing-component: 48px;
+
+  /* Personal site, same design line as noctra.studio: Satoshi + mono data, near-black, neutral greys, one emerald accent. */
+  --font-satoshi: 'Satoshi', ui-sans-serif, system-ui, sans-serif;
+  --font-data: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 :root {
@@ -346,4 +366,70 @@ html.lenis body {
 @keyframes stack-pin {
   from { translate: 0 0; }
   to { translate: 0 var(--pin); }
+}
+
+
+/* Personal site shell. Deliberately static: no scroll-jacking, no custom cursor, no intro. */
+.site {
+  font-family: var(--font-satoshi);
+  background-color: var(--color-site-bg);
+  color: var(--color-site-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+.site ::selection {
+  background: var(--color-site-accent);
+  color: var(--color-site-on-accent);
+}
+
+.site section[id] {
+  scroll-margin-top: 96px;
+}
+
+.site details > summary {
+  list-style: none;
+}
+
+.site details > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Light is the base palette; .dark (set by next-themes) switches to the noctra.studio look. */
+:root {
+  --site-bg: #fafafa;
+  --site-surface: #ffffff;
+  --site-line: rgba(0, 0, 0, 0.1);
+  --site-text: #0a0a0a;
+  --site-muted: #525252;
+  --site-dim: #737373;
+  --site-accent: #047857;
+  --site-on-accent: #ffffff;
+  --site-studio: #ecfdf5;
+  --site-studio-text: #3f5a4d;
+}
+
+.dark {
+  --site-bg: #0a0a0a;
+  --site-surface: #111111;
+  --site-line: rgba(255, 255, 255, 0.1);
+  --site-text: #fafafa;
+  --site-muted: #a3a3a3;
+  --site-dim: #737373;
+  --site-accent: #10b981;
+  --site-on-accent: #04120d;
+  --site-studio: #07130e;
+  --site-studio-text: #a7b8b0;
+}
+
+/* The page owns the whole canvas, including overscroll, whichever theme is active. */
+body:has(.site) {
+  background-color: var(--site-bg) !important;
+}
+
+.site {
+  color-scheme: light;
+}
+
+.dark .site {
+  color-scheme: dark;
 }
