@@ -61,6 +61,10 @@ const RESUME: Record<Locale, ResumeContent> = {
         ],
       },
       {
+        category: "AI & Agents",
+        items: ["LLMs", "RAG", "AI Agents", "Prompt Engineering", "AI Workflow Automation"],
+      },
+      {
         category: "UI & Performance",
         items: [
           "TailwindCSS",
@@ -90,6 +94,10 @@ const RESUME: Record<Locale, ResumeContent> = {
           "GitLab",
           "SQL",
         ],
+      },
+      {
+        category: "Currently learning",
+        items: ["AWS", "Cloudflare Workers", "Docker", "Kubernetes", "Cybersecurity (Google certificate)"],
       },
     ],
     experience: [
@@ -171,7 +179,7 @@ const RESUME: Record<Locale, ResumeContent> = {
     ],
     labels: {
       summary: "Profile",
-      skills: "Skills",
+      skills: "Knowledge",
       experience: "Experience",
       projects: "Selected work",
       education: "Education",
@@ -195,6 +203,10 @@ const RESUME: Record<Locale, ResumeContent> = {
         items: ["React.js", "Next.js (App Router)", "TypeScript", "JavaScript (ES6+)", "HTML5", "CSS3"],
       },
       {
+        category: "IA y Agentes",
+        items: ["LLMs", "RAG", "AI Agents", "Prompt Engineering", "AI Workflow Automation"],
+      },
+      {
         category: "UI y Performance",
         items: ["TailwindCSS", "GSAP", "Framer Motion", "CSS Grid", "Figma", "Web Vitals Optimization"],
       },
@@ -208,6 +220,10 @@ const RESUME: Record<Locale, ResumeContent> = {
           "Git", "Vercel", "Splunk", "Grafana", "Jira", "Agile/Scrum", "AEM",
           "ServiceNow (CSA)", "AWS (CloudWatch, EC2, S3)", "GitLab", "SQL",
         ],
+      },
+      {
+        category: "Aprendiendo ahora",
+        items: ["AWS", "Cloudflare Workers", "Docker", "Kubernetes", "Ciberseguridad (certificado de Google)"],
       },
     ],
     experience: [
@@ -289,7 +305,7 @@ const RESUME: Record<Locale, ResumeContent> = {
     ],
     labels: {
       summary: "Perfil",
-      skills: "Habilidades",
+      skills: "Conocimiento",
       experience: "Experiencia",
       projects: "Proyectos",
       education: "Educación",

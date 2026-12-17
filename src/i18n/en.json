@@ -752,17 +752,24 @@
       "founder": "Founder"
     },
     "stack": {
-      "label": "Stack",
-      "title": "What I know, and what I'm still learning.",
-      "intro": "Honest levels. Whatever I'm still learning is marked as such.",
-      "levels": {
-        "expert": "Expert",
-        "proficient": "Proficient",
-        "familiar": "Familiar",
-        "learning": "Learning"
+      "label": "Knowledge",
+      "title": "What I know, what I'm learning, and where I'm aiming.",
+      "intro": "No level bars: a self-assigned level validates nothing. This is what I've actually used, what I'm building toward now, and how I keep up with the changes.",
+      "known": "What I know",
+      "learning": "Learning now",
+      "next": "Where I'm aiming",
+      "categories": {
+        "frontend": "Frontend",
+        "ai": "AI & agents",
+        "cloud": "Cloud & data",
+        "security": "Security",
+        "tools": "Tooling"
       },
-      "practical": "Working knowledge",
-      "legend": "Level"
+      "nextItems": [
+        "From automating tasks with AI to designing reliable, measurable agent workflows.",
+        "Cloud, observability and architecture: growing from frontend engineer into systems architect.",
+        "Build my own products with AI at the core."
+      ]
     },
     "goals": {
       "label": "Goals",

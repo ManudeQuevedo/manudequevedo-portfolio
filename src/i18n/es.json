@@ -752,17 +752,24 @@
       "founder": "Fundador"
     },
     "stack": {
-      "label": "Stack",
-      "title": "Lo que domino y lo que estoy aprendiendo.",
-      "intro": "Niveles honestos. Lo que sigo aprendiendo lo marco como tal.",
-      "levels": {
-        "expert": "Experto",
-        "proficient": "Competente",
-        "familiar": "Familiar",
-        "learning": "Aprendiendo"
+      "label": "Conocimiento",
+      "title": "Lo que sé, lo que estoy aprendiendo y hacia dónde apunto.",
+      "intro": "Sin barras de nivel: un nivel autoasignado no valida nada. Aquí va lo que he usado de verdad, lo que estoy construyendo ahora y cómo me mantengo al día.",
+      "known": "Lo que sé",
+      "learning": "Estoy aprendiendo",
+      "next": "Hacia dónde apunto",
+      "categories": {
+        "frontend": "Frontend",
+        "ai": "IA y agentes",
+        "cloud": "Cloud y datos",
+        "security": "Seguridad",
+        "tools": "Herramientas"
       },
-      "practical": "Uso práctico",
-      "legend": "Nivel"
+      "nextItems": [
+        "De automatizar tareas con IA a diseñar flujos con agentes confiables y medibles.",
+        "Cloud, observabilidad y arquitectura: pasar de frontend engineer a arquitecto de sistemas.",
+        "Construir productos propios con IA en el centro."
+      ]
     },
     "goals": {
       "label": "Metas",
