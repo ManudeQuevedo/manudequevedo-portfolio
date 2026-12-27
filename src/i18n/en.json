@@ -799,7 +799,7 @@
     "projects": {
       "label": "Projects",
       "title": "Shipped work.",
-      "intro": "Six real projects, in production.",
+      "intro": "Eight live projects: client work, my studio and two products of my own.",
       "visit": "Visit site",
       "items": {
         "bridge-capital": "Bilingual site for an investment advisory firm. Delivered in 3 weeks.",
@@ -807,7 +807,9 @@
         "4all": "Brand and website redesign, plus custom email templates.",
         "dyma-group": "Site redesign on a modern stack, with interactive renders.",
         "clover-and-tread": "Full website redesign for a marketing agency.",
-        "noctra-studio": "My studio: site, brand and internal tools."
+        "noctra-studio": "My studio: site, brand and internal tools.",
+        "melior": "A habit app with a private, on-device encrypted journal. Invite-only beta.",
+        "abre-la-puerta": "An awareness and adoption platform for dogs and cats in Mexico. Just launched."
       }
     },
     "studio": {
