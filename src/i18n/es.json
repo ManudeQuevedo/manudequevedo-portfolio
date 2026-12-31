@@ -799,7 +799,7 @@
     "projects": {
       "label": "Proyectos",
       "title": "Trabajo entregado.",
-      "intro": "Seis proyectos reales, en producción.",
+      "intro": "Ocho proyectos en línea: clientes, mi estudio y dos productos propios.",
       "visit": "Ver sitio",
       "items": {
         "bridge-capital": "Sitio bilingüe para una asesoría de inversiones. Entregado en 3 semanas.",
@@ -807,7 +807,9 @@
         "4all": "Rediseño de marca y de sitio web, más plantillas de correo personalizadas.",
         "dyma-group": "Rediseño del sitio con un stack moderno y renders interactivos.",
         "clover-and-tread": "Rediseño completo del sitio web de una agencia de marketing.",
-        "noctra-studio": "Mi estudio: sitio, marca y herramientas internas."
+        "noctra-studio": "Mi estudio: sitio, marca y herramientas internas.",
+        "melior": "App de hábitos con diario privado cifrado en el dispositivo. En beta por invitación.",
+        "abre-la-puerta": "Plataforma de difusión y adopción de perros y gatos en México. Recién lanzada."
       }
     },
     "studio": {

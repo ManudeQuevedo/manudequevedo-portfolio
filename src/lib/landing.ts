@@ -35,7 +35,7 @@ const card = (name: string): LocalizedValue => ({
   en: `/projects/card/${name}-hero-en.webp`,
 });
 
-// Curated list for the portfolio: five client projects (Woodax Design and its CNC site count as one) plus my own studio.
+// Curated list for the portfolio: five client projects (Woodax Design and its CNC site count as one), my own studio and two products.
 export const LANDING_PROJECTS: LandingProject[] = [
   {
     slug: "bridge-capital",
@@ -79,5 +79,19 @@ export const LANDING_PROJECTS: LandingProject[] = [
     category: "own",
     image: card("noctra"),
     link: { es: "https://www.noctra.studio/es", en: "https://www.noctra.studio/en" },
+  },
+  {
+    slug: "melior",
+    name: "Melior",
+    category: "product",
+    image: card("melior"),
+    link: { es: "https://melior.live/es", en: "https://melior.live/en" },
+  },
+  {
+    slug: "abre-la-puerta",
+    name: "Abre la Puerta",
+    category: "product",
+    image: card("abrelapuerta"),
+    link: { es: "https://www.abrelapuerta.org", en: "https://www.abrelapuerta.org/en" },
   },
 ];
