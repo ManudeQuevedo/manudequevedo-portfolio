@@ -107,7 +107,7 @@ const RESUME: Record<Locale, ResumeContent> = {
         period: "Oct 2026 - Present",
         location: "Querétaro, Mexico",
         bullets: [
-          "Founded a web studio for LATAM businesses (Next.js, TypeScript, TailwindCSS, Supabase, SEO/GEO); one project delivered and three more in progress.",
+          "Founded a web studio for LATAM businesses (Next.js, TypeScript, TailwindCSS, Supabase, SEO/GEO); eight live projects: five for clients, the studio site and two products of my own.",
           "Building an in-house tooling ecosystem (Noctra Ops, Brand and Cal) that removes friction between the studio and its clients.",
         ],
       },
@@ -258,7 +258,7 @@ const RESUME: Record<Locale, ResumeContent> = {
         period: "Oct 2026 – Actualidad",
         location: "Querétaro, México",
         bullets: [
-          "Fundé un estudio web para negocios en LATAM (Next.js, TypeScript, TailwindCSS, Supabase, SEO/GEO); un proyecto entregado y tres más en curso.",
+          "Fundé un estudio web para negocios en LATAM (Next.js, TypeScript, TailwindCSS, Supabase, SEO/GEO); ocho proyectos en línea: cinco de clientes, el sitio del estudio y dos productos propios.",
           "Construyo un ecosistema de herramientas propias (Noctra Ops, Brand y Cal) que elimina fricción entre el estudio y sus clientes.",
         ],
       },
