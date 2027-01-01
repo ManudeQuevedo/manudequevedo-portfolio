@@ -29,7 +29,7 @@ function LocalTime() {
   }, [locale]);
 
   return (
-    <span className="hidden items-center gap-2 font-data text-xs text-site-dim sm:flex lg:hidden xl:flex">
+    <span className="hidden items-center gap-2 font-data text-xs text-site-dim sm:flex">
       <span aria-hidden className="size-1.5 rounded-full bg-site-accent" />
       Querétaro{time ? ` · ${time}` : ""}
     </span>
@@ -46,9 +46,7 @@ export function SiteHeader() {
       <div className="mx-auto flex max-w-[1200px] items-center justify-between gap-2 px-5 py-3 sm:gap-6 md:px-8">
         <div className="flex shrink-0 items-center gap-5">
           <a href="#top" className="inline-flex items-center whitespace-nowrap text-sm font-bold tracking-tight sm:text-[15px]">
-            <span>
-              Manu<span className="max-[389px]:hidden"> de Quevedo</span>
-            </span>
+            Manu de Quevedo
           </a>
           <LocalTime />
         </div>
