@@ -4,6 +4,10 @@ import { NextConfig } from 'next';
 const withNextIntl = createNextIntlPlugin();
 
 const nextConfig: NextConfig = {
+    // The blog was removed; old links go to the home page. Temporary, in case it comes back.
+    async redirects() {
+        return [{ source: '/:locale(es|en|it)/blog', destination: '/:locale', permanent: false }];
+    },
     images: {
         formats: ['image/avif', 'image/webp'],
         minimumCacheTTL: 60 * 60 * 24 * 30,

@@ -81,7 +81,7 @@ export const experience: ExperienceItem[] = [
     location: "Querétaro, MX",
     logo: "/noctra-logo.png",
     description: "Digital studio with an engineering mindset, based in Querétaro. Branding, websites, SEO, GEO (visibility in AI answers like ChatGPT) and automation, plus in-house software, for businesses across LATAM that want to grow with structure.",
-    highlight: "One project delivered (Woodax Design) and three more in progress.",
+    highlight: "Eight live projects: five for clients, the studio's own site and two products of my own.",
     metricKey: "noctra_projects",
     tags: ["Next.js", "TypeScript", "TailwindCSS", "Supabase", "SEO", "GEO"],
     isFounder: true,
