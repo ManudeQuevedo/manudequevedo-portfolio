@@ -4,9 +4,9 @@ import { useTransition } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { useRouter, usePathname } from "@/i18n/routing";
 
-const LOCALES = ["es", "en"] as const;
+const LOCALES = ["es", "en", "it"] as const;
 
-// LocaleToggle swaps ES/EN in place, keeping the scroll position.
+// LocaleToggle swaps ES/EN/IT in place, keeping the scroll position.
 export function LocaleToggle() {
   const router = useRouter();
   const pathname = usePathname();

@@ -6,6 +6,7 @@ import { ThemeProvider } from "next-themes";
 import { routing } from "@/i18n/routing";
 
 const SITE_URL = "https://manudequevedo.com";
+const OG_LOCALES: Record<string, string> = { es: "es_MX", en: "en_US", it: "it_IT" };
 
 // generateMetadata builds the per-locale SEO and link-preview (Open Graph / X card) tags.
 export async function generateMetadata({
@@ -21,7 +22,8 @@ export async function generateMetadata({
   const description = t("description");
   const url = `${SITE_URL}/${locale}`;
   const image = {
-    url: `${SITE_URL}/og/og-${locale}.png`,
+    // There is no Italian card yet, so it shares the English one.
+    url: `${SITE_URL}/og/og-${locale === "es" ? "es" : "en"}.png`,
     width: 1200,
     height: 630,
     alt: t("ogAlt"),
@@ -32,7 +34,7 @@ export async function generateMetadata({
     description,
     alternates: {
       canonical: url,
-      languages: { es: `${SITE_URL}/es`, en: `${SITE_URL}/en` },
+      languages: { es: `${SITE_URL}/es`, en: `${SITE_URL}/en`, it: `${SITE_URL}/it` },
     },
     openGraph: {
       type: "website",
@@ -40,7 +42,7 @@ export async function generateMetadata({
       title,
       description,
       url,
-      locale: locale === "es" ? "es_MX" : "en_US",
+      locale: OG_LOCALES[locale],
       images: [image],
     },
     twitter: {

@@ -8,5 +8,5 @@ export default createMiddleware({
 
 export const config = {
   // Match only internationalized pathnames
-  matcher: ["/", "/(en|es)/:path*"],
+  matcher: ["/", "/(en|es|it)/:path*"],
 };

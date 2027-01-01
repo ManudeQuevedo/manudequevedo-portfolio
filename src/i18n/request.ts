@@ -8,8 +8,11 @@ export default getRequestConfig(async ({ requestLocale }) => {
     locale = routing.defaultLocale;
   }
 
+  const messages = (await import(`./${locale}.json`)).default;
+
+  // Italian only covers the home page; the legacy namespaces (old chrome, case studies) fall back to English.
   return {
     locale,
-    messages: (await import(`./${locale}.json`)).default,
+    messages: locale === "it" ? { ...(await import("./en.json")).default, ...messages } : messages,
   };
 });
