@@ -22,16 +22,23 @@ export async function generateMetadata({
   const description = t("description");
   const url = `${SITE_URL}/${locale}`;
   const image = {
-    // There is no Italian card yet, so it shares the English one.
-    url: `${SITE_URL}/og/og-${locale === "es" ? "es" : "en"}.png`,
+    url: `${SITE_URL}/og/manu-de-quevedo-${locale}.png`,
     width: 1200,
     height: 630,
+    type: "image/png",
     alt: t("ogAlt"),
   };
 
   return {
     title,
     description,
+    icons: {
+      icon: [
+        { url: "/favicon.ico", sizes: "16x16 32x32 48x48" },
+        { url: "/favicon.svg", type: "image/svg+xml" },
+      ],
+      apple: "/apple-touch-icon.png",
+    },
     alternates: {
       canonical: url,
       languages: { es: `${SITE_URL}/es`, en: `${SITE_URL}/en`, it: `${SITE_URL}/it` },
