@@ -81,38 +81,39 @@
     "items": {
       "0": {
         "company": "Noctra Studio",
-        "role": "Founder & Lead Engineer",
+        "role": "Founder",
         "period": "Oct 2026 - Present",
         "location": "Querétaro, MX",
-        "description": "Digital studio with an engineering mindset, based in Querétaro. Branding, websites, SEO, GEO (visibility in AI answers like ChatGPT) and automation, plus in-house software, for businesses across LATAM that want to grow with structure.",
-        "highlight": "Eight live projects: five for clients, the studio's own site and two products of my own. Alongside client work, I'm building an in-house tooling ecosystem that removes friction between the agency and its clients.",
+        "description": "Web studio for small and mid-sized businesses in Latin America. I own every project end to end: discovery, UX/UI, development, SEO and launch.",
+        "highlight": "Shipped four client websites that are live today: custom carpentry and CNC cutting, B2B tech consulting, industrial cranes, and a marketing agency",
         "details": [
-          "Noctra Ops: The hub businesses use to manage their sales flow and also understand how their website looks on the internet and what to improve, without multiple subscriptions or unnecessary complexity. It covers everything from discovery forms clients fill in from any device to dynamic generation of proposals, contracts and cancellation records, all within the legal framework. Estimated release: Q1 2027.",
-          "Noctra Brand: Creates brand guidelines and deploys them to a URL so they can be explored dynamically, instead of a flat PDF.",
-          "Noctra Cal: A scheduling service with the same functionality as Calendly or Cal.com, included at no extra cost and with no subscription for clients who work with us."
+          "Launched two products of my own: Melior, a habit app with an on-device encrypted journal (invite-only beta), and Abre la Puerta, a pet adoption platform for Mexico",
+          "Added automated checks to Melior so every pull request runs a dependency audit, tests and a build before merging",
+          "Building Noctra Ops, an operations platform with built-in AI that keeps maintenance, change requests and performance in one place (in development)",
+          "Clients own their code, domains and data, so they are never locked in"
         ],
         "tags": [
           "Next.js",
           "TypeScript",
-          "TailwindCSS",
+          "Tailwind CSS",
           "Supabase",
-          "SEO",
-          "GEO"
+          "Vercel",
+          "GitHub Actions"
         ]
       },
       "1": {
         "company": "Goldman Sachs",
-        "role": "L2 Support Engineer · AppBank (GSAM)",
-        "employmentType": "Full-time",
+        "role": "Software Support Engineer",
+        "employmentType": "Contract",
         "period": "Apr 2026 - Present",
-        "location": "Querétaro, Mexico · Remote · Via Coforge",
-        "description": "L2 support engineer on AppBank, within Goldman Sachs Asset Management (GSAM). I keep internal applications reliable and secure: I investigate production failures and automate the work that keeps repeating.",
-        "highlight": "Turning repetitive operational work into AI-agent automations, so the team spends its time on engineering instead of toil.",
+        "location": "Querétaro, Mexico · Remote",
+        "description": "Production support for the Asset Management Digital platform: keeping internal applications stable and taking issues from the first alert to the root cause.",
+        "highlight": "Trace production errors from Splunk logs through application code and SQL databases to the root cause, so the fix targets the source and not the symptom",
         "details": [
-          "Validated errors and debugged application code and SQL databases, tracing issues across the stack down to root cause.",
-          "Monitored and troubleshot workloads on AWS (CloudWatch, EC2, S3), using Splunk and Grafana for observability and incident triage.",
-          "Automated repetitive tasks with AI agents, cutting manual effort on recurring operational work.",
-          "Worked on application security and GitLab-based workflows, and contributed to the UI/UX of the Advisor website."
+          "Monitor AWS-hosted applications with CloudWatch and support EC2 and S3 issues during incident triage",
+          "Support the AEM migration from the legacy version to the current one while keeping digital asset workflows running",
+          "Reduced manual effort on recurring operational work by automating repetitive tasks with AI agents",
+          "Review code and validate repositories to catch problems before they reach deployment"
         ],
         "tags": [
           "AWS",
@@ -123,22 +124,21 @@
           "GitLab",
           "Splunk",
           "Grafana",
-          "AI Agents",
-          "Security"
+          "AEM",
+          "AI Agents"
         ]
       },
       "2": {
         "company": "Tata Consultancy Services",
         "role": "UI Developer",
         "employmentType": "Full-time",
-        "period": "Apr 2023 - Apr 2026 · 3 yrs",
+        "period": "Apr 2023 - Apr 2026 · 3 yrs 1 mo",
         "location": "Querétaro, Mexico · Remote",
-        "description": "While my role evolved to support the Publishing team during a large-scale AEM migration, I took the initiative to act as the primary technical bridge between content and development teams.",
-        "highlight": "Designed and implemented a comprehensive onboarding and mentorship program from scratch: technical documentation and guides that reduced ramp-up time and recurring errors.",
+        "description": "Technical bridge between the content and development teams during a large-scale AEM migration for the Publishing team.",
+        "highlight": "Cut ramp-up time and recurring errors for new team members by building the onboarding and mentorship program from scratch, with its technical documentation and guides",
         "details": [
-          "Proactively investigated and pre-diagnosed performance issues and bugs within AEM's React-based components, collaborating with developers to accelerate the resolution cycle.",
-          "Conceptualized an internal knowledge base portal to centralize documentation and streamline processes.",
-          "Designed the security architecture proposal for that portal, including SSO and role-based access control."
+          "Sped up bug resolution by investigating performance issues in AEM React components and handing developers a diagnosis instead of a symptom",
+          "Designed the security architecture, with SSO and role-based access control, for a proposed internal knowledge base to centralize team documentation"
         ],
         "tags": [
           "AEM",
@@ -155,12 +155,12 @@
         "employmentType": "Full-time",
         "period": "Sep 2019 - Apr 2023 · 3 yrs 8 mos",
         "location": "Mexico · Hybrid",
-        "description": "Collaborated on migrating the T-Mobile web application from AngularJS to Angular 7, then expanded into ServiceNow development across DevOps and monitoring workflows.",
-        "highlight": "Led production incident response: root-cause analysis, cross-team coordination, and high availability maintenance.",
+        "description": "Led production incident response and adapted ServiceNow to the business, after starting on front-end modernization for T-Mobile.",
+        "highlight": "Kept systems available by leading the response to production incidents: root-cause analysis and coordination with development teams until service was restored",
         "details": [
-          "Refactored components and wrote unit tests with Jest/Mocha within a microservices architecture.",
-          "Customized Incident, CMDB and Service Catalog modules using Business Rules and Script Includes.",
-          "Expanded technical scope into Splunk/Grafana workflows to strengthen observability and incident triage."
+          "Improved incident triage by extending monitoring workflows with Splunk and Grafana",
+          "Adapted ServiceNow to business processes by customizing the Incident, CMDB and Service Catalog modules with Business Rules and Script Includes",
+          "Helped move the T-Mobile web application from AngularJS to Angular 7, refactoring components and adding unit tests (Jest, Mocha) in a microservices architecture"
         ],
         "tags": [
           "Angular 7",
@@ -177,12 +177,11 @@
         "employmentType": "Seasonal",
         "period": "Apr 2019 - Aug 2019 · 5 mos",
         "location": "Querétaro, Mexico · Remote",
-        "description": "Joined Quiubas Mobile before its Twilio acquisition. Contributed to the front-end team rewriting the entire client-side codebase from AngularJS to vanilla React.js.",
-        "highlight": "Built functional components with the Hooks API and helped establish a cleaner, more testable frontend foundation, shipped with zero regressions during acquisition.",
+        "description": "Front-end contributor on the rewrite of the entire client-side codebase from AngularJS to React. Quiubas was later acquired by Twilio.",
+        "highlight": "Left the codebase cleaner and easier to test by rebuilding screens as functional components with the Hooks API",
         "details": [
-          "Implemented components with useState/useEffect to simplify side-effects and local state management.",
-          "Structured complex responsive layouts with CSS Grid without relying on third-party layout libraries.",
-          "Worked in an Agile cadence with daily stand-ups and two-week sprints to ship incremental improvements."
+          "Built complex responsive layouts with CSS Grid, with no third-party layout library to maintain",
+          "Shipped improvements every two-week sprint as part of an Agile team"
         ],
         "tags": [
           "React",
@@ -197,11 +196,11 @@
         "role": "Web Content Specialist",
         "period": "May 2017 - Mar 2019 · 1 yr 11 mos",
         "location": "Mexico City, Mexico · Hybrid",
-        "description": "Where I discovered software engineering. Moved beyond content management into internal tooling and process improvements for a platform serving millions of users.",
-        "highlight": "Built an internal email-generation tool using Twig (PHP) while managing multi-regional web content.",
+        "description": "Kept multi-region e-commerce content live and up to date, and moved from content into engineering along the way.",
+        "highlight": "Gave the team an in-house way to generate emails by contributing to an internal tool built with Twig (PHP)",
         "details": [
-          "Managed website content operations using HTML, CSS and JavaScript across multiple regions.",
-          "Gained first hands-on experience with AWS and web operations, reinforcing my transition into full-time engineering."
+          "Managed website content across several regions with HTML, CSS and JavaScript",
+          "Got first hands-on experience with AWS and web operations, which led to a full-time engineering career"
         ],
         "tags": [
           "HTML",
@@ -799,7 +798,7 @@
     "projects": {
       "label": "Projects",
       "title": "What I solved, and how.",
-      "intro": "Five client projects, my studio and two products of my own.",
+      "intro": "Four client sites, one collaboration, my studio and two products of my own.",
       "visit": "Visit site",
       "items": {
         "bridge-capital": "The firm needed to convey trust without losing its identity. With Clover & Tread in charge of the brand, I did the web design and development: images 83% lighter, regulatory backing in plain sight and a contact form with clear consent.",
