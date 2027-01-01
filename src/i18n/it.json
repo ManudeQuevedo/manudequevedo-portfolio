@@ -17,38 +17,39 @@
     "items": {
       "0": {
         "company": "Noctra Studio",
-        "role": "Fondatore e Lead Engineer",
+        "role": "Fondatore",
         "period": "Ott 2026 - Presente",
         "location": "Querétaro, MX",
-        "description": "Studio digitale con mentalità ingegneristica, con base a Querétaro. Branding, siti web, SEO, GEO (visibilità nelle risposte di IA come ChatGPT) e automazione, oltre a software proprietario, per aziende dell'America Latina che vogliono crescere con struttura.",
-        "highlight": "Otto progetti online: cinque per clienti, il sito dello studio e due prodotti miei. In parallelo ai progetti per i clienti, sviluppo internamente un ecosistema di strumenti che elimina gli attriti tra l'agenzia e i suoi clienti.",
+        "description": "Studio web per piccole e medie imprese dell'America Latina. Seguo ogni progetto dall'inizio alla fine: discovery, UX/UI, sviluppo, SEO e lancio.",
+        "highlight": "Ho consegnato quattro siti di clienti oggi online: falegnameria su misura e taglio CNC, consulenza tecnologica B2B, gru industriali e un'agenzia di marketing",
         "details": [
-          "Noctra Ops: la centrale con cui le aziende gestiscono il proprio flusso di vendita e capiscono anche come appare il loro sito in rete e cosa migliorare, senza abbonamenti multipli né complessità inutili. Va dai moduli di discovery, compilabili da qualsiasi dispositivo, alla generazione dinamica di proposte, contratti e atti di recesso, il tutto nel rispetto del quadro legale. Rilascio previsto: Q1 2027.",
-          "Noctra Brand: crea brand guidelines e le pubblica a un URL, per consultarle in modo dinamico invece che in un PDF statico.",
-          "Noctra Cal: servizio di prenotazione appuntamenti con le stesse funzionalità di Calendly o Cal.com, incluso senza costi aggiuntivi né abbonamento per i clienti che lavorano con noi."
+          "Ho lanciato due prodotti miei: Melior, un'app per le abitudini con diario cifrato sul dispositivo (beta su invito), e Abre la Puerta, una piattaforma di adozione di animali in Messico",
+          "Ho aggiunto controlli automatici a Melior: ogni pull request esegue audit delle dipendenze, test e build prima dell'integrazione",
+          "Sto costruendo Noctra Ops, una piattaforma operativa con IA integrata che riunisce manutenzione, richieste di modifica e prestazioni in un unico posto (in sviluppo)",
+          "Codice, domini e dati appartengono a ogni cliente, che quindi non resta mai vincolato allo studio"
         ],
         "tags": [
           "Next.js",
           "TypeScript",
-          "TailwindCSS",
+          "Tailwind CSS",
           "Supabase",
-          "SEO",
-          "GEO"
+          "Vercel",
+          "GitHub Actions"
         ]
       },
       "1": {
         "company": "Goldman Sachs",
-        "role": "Software Engineer · AppBank (GSAM)",
-        "employmentType": "Full-time",
+        "role": "Software Support Engineer",
+        "employmentType": "Contract",
         "period": "Apr 2026 - Presente",
         "location": "Querétaro, Messico · Da remoto",
-        "description": "Software Engineer nella divisione AppBank di Goldman Sachs Asset Management (GSAM): mantengo le applicazioni interne dell'azienda affidabili, sicure e veloci da rilasciare, dal debug dei problemi in produzione all'automazione di ciò che nessuno dovrebbe fare due volte.",
-        "highlight": "Trasformo il lavoro operativo ripetitivo in automazioni con agenti IA, così il team dedica il proprio tempo all'ingegneria e non alle attività manuali.",
+        "description": "Supporto alla produzione per la piattaforma Asset Management Digital: mantengo stabili le applicazioni interne e seguo i problemi dal primo avviso alla causa radice.",
+        "highlight": "Traccio gli errori di produzione dai log di Splunk, attraverso il codice applicativo e i database SQL, fino alla causa radice, per correggere l'origine e non il sintomo",
         "details": [
-          "Ho verificato errori ed eseguito il debug di codice applicativo e database SQL, seguendo i problemi lungo tutto lo stack fino alla causa radice.",
-          "Ho monitorato e risolto incidenti su AWS (CloudWatch, EC2, S3), usando Splunk e Grafana per l'osservabilità e il triage.",
-          "Ho automatizzato attività ripetitive con agenti IA, riducendo il lavoro manuale nelle operazioni ricorrenti.",
-          "Ho lavorato sulla sicurezza applicativa e sui flussi GitLab, e ho contribuito alla UI/UX del sito web di Advisor."
+          "Monitoro applicazioni su AWS con CloudWatch e supporto i problemi di EC2 e S3 durante il triage degli incidenti",
+          "Supporto la migrazione di AEM dalla versione precedente a quella attuale senza interrompere i flussi dei contenuti digitali",
+          "Ho ridotto il lavoro manuale nelle attività operative ricorrenti automatizzandole con agenti IA",
+          "Reviso il codice e valido i repository per individuare i problemi prima del rilascio"
         ],
         "tags": [
           "AWS",
@@ -59,22 +60,21 @@
           "GitLab",
           "Splunk",
           "Grafana",
-          "AI Agents",
-          "Security"
+          "AEM",
+          "AI Agents"
         ]
       },
       "2": {
         "company": "Tata Consultancy Services",
         "role": "UI Developer",
         "employmentType": "Full-time",
-        "period": "Apr 2023 - Apr 2026 · 3 anni",
+        "period": "Apr 2023 - Apr 2026 · 3 anni e 1 mese",
         "location": "Querétaro, Messico · Da remoto",
-        "description": "Mentre il mio ruolo evolveva per supportare il team Publishing in una migrazione AEM su larga scala, ho fatto da principale ponte tecnico tra contenuti e sviluppo.",
-        "highlight": "Ho progettato e realizzato da zero un programma di onboarding e mentoring: documentazione tecnica e guide che hanno ridotto i tempi di inserimento e gli errori ricorrenti.",
+        "description": "Ponte tecnico tra i team di contenuti e sviluppo durante una migrazione AEM su larga scala per il team Publishing.",
+        "highlight": "Ho ridotto i tempi di inserimento e gli errori ricorrenti dei nuovi membri creando da zero il programma di onboarding e mentoring, con documentazione tecnica e guide",
         "details": [
-          "Ho analizzato e pre-diagnosticato in modo proattivo problemi di performance e bug nei componenti React di AEM, collaborando con gli sviluppatori per accelerarne la risoluzione.",
-          "Ho ideato un portale interno di knowledge base per centralizzare la documentazione e ottimizzare i processi.",
-          "Ho definito la proposta di architettura di sicurezza del portale, con SSO e controllo degli accessi basato sui ruoli."
+          "Ho accelerato la risoluzione dei bug analizzando problemi di performance nei componenti React di AEM e consegnando agli sviluppatori una diagnosi invece di un sintomo",
+          "Ho progettato l'architettura di sicurezza, con SSO e controllo degli accessi basato sui ruoli, per una proposta di knowledge base interna che centralizzasse la documentazione del team"
         ],
         "tags": [
           "AEM",
@@ -91,12 +91,12 @@
         "employmentType": "Full-time",
         "period": "Set 2019 - Apr 2023 · 3 anni e 8 mesi",
         "location": "Messico · Ibrido",
-        "description": "Ho collaborato alla migrazione dell'applicazione di T-Mobile da AngularJS ad Angular 7, per poi estendere il mio ruolo a ServiceNow nei flussi DevOps e di monitoraggio.",
-        "highlight": "Ho guidato la risposta agli incidenti in produzione: analisi della causa radice, coordinamento tra team e mantenimento dell'alta disponibilità.",
+        "description": "Ho guidato la risposta agli incidenti in produzione e adattato ServiceNow al business, dopo aver iniziato dalla modernizzazione del front-end di T-Mobile.",
+        "highlight": "Ho mantenuto disponibili i sistemi guidando la risposta agli incidenti in produzione: analisi della causa radice e coordinamento con lo sviluppo fino al ripristino del servizio",
         "details": [
-          "Ho eseguito il refactoring di componenti e scritto unit test con Jest/Mocha in un'architettura a microservizi.",
-          "Ho personalizzato i moduli Incident, CMDB e Service Catalog usando Business Rules e Script Includes.",
-          "Ho ampliato il raggio tecnico ai flussi con Splunk/Grafana per rafforzare l'osservabilità e il triage degli incidenti."
+          "Ho migliorato il triage degli incidenti estendendo i flussi di monitoraggio con Splunk e Grafana",
+          "Ho adattato ServiceNow ai processi aziendali personalizzando i moduli Incident, CMDB e Service Catalog con Business Rules e Script Includes",
+          "Ho contribuito a migrare l'applicazione web di T-Mobile da AngularJS ad Angular 7, con refactoring dei componenti e unit test (Jest, Mocha) in un'architettura a microservizi"
         ],
         "tags": [
           "Angular 7",
@@ -113,12 +113,11 @@
         "employmentType": "Seasonal",
         "period": "Apr 2019 - Ago 2019 · 5 mesi",
         "location": "Querétaro, Messico · Da remoto",
-        "description": "Sono entrato in Quiubas Mobile prima della sua acquisizione da parte di Twilio. Ho contribuito al team frontend che ha riscritto tutto il codice client da AngularJS a React.js puro.",
-        "highlight": "Ho costruito componenti funzionali con la Hooks API e ho lasciato una base frontend più pulita e testabile, consegnata durante l'acquisizione e senza regressioni.",
+        "description": "Ho contribuito al front-end nella riscrittura di tutto il codice client da AngularJS a React. Quiubas è stata poi acquisita da Twilio.",
+        "highlight": "Ho lasciato il codice più pulito e facile da testare ricostruendo le schermate come componenti funzionali con la Hooks API",
         "details": [
-          "Ho implementato componenti con useState/useEffect per semplificare la gestione dello stato locale e dei side effect.",
-          "Ho strutturato layout responsive complessi con CSS Grid, senza dipendere da librerie di terze parti.",
-          "Ho lavorato in un flusso Agile, con stand-up giornalieri e sprint di due settimane, per rilasciare miglioramenti incrementali."
+          "Ho costruito layout responsive complessi con CSS Grid, senza librerie di terze parti da mantenere",
+          "Ho rilasciato miglioramenti a ogni sprint di due settimane come parte di un team Agile"
         ],
         "tags": [
           "React",
@@ -133,11 +132,11 @@
         "role": "Web Content Specialist",
         "period": "Mag 2017 - Mar 2019 · 1 anno e 11 mesi",
         "location": "Città del Messico, Messico · Ibrido",
-        "description": "Dove ho scoperto l'ingegneria del software. Sono andato oltre la gestione dei contenuti, verso strumenti interni e miglioramenti di processo per una piattaforma con milioni di utenti.",
-        "highlight": "Ho costruito uno strumento interno per generare email con Twig (PHP) mentre gestivo contenuti web per più regioni.",
+        "description": "Ho mantenuto online e aggiornati i contenuti e-commerce di più regioni, passando lungo il percorso dai contenuti all'ingegneria.",
+        "highlight": "Ho dato al team un modo interno di generare email contribuendo a uno strumento realizzato con Twig (PHP)",
         "details": [
-          "Ho gestito le operazioni sui contenuti con HTML, CSS e JavaScript per più regioni.",
-          "Ho maturato la mia prima esperienza pratica con AWS e web operations, rafforzando il passaggio all'ingegneria a tempo pieno."
+          "Ho gestito contenuti web di più regioni con HTML, CSS e JavaScript",
+          "Ho maturato la mia prima esperienza pratica con AWS e web operations, che mi ha portato a una carriera a tempo pieno nell'ingegneria"
         ],
         "tags": [
           "HTML",
