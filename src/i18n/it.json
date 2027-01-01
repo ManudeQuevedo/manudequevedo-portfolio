@@ -2,7 +2,7 @@
   "experience": {
     "label": "Percorso",
     "headline": "La strada fin qui.",
-    "intro": "Dallo sviluppo di e-commerce su larga scala alla guida di sistemi UI in un'azienda globale, fino a fondare il mio studio. Ogni ruolo mi ha insegnato qualcosa che il precedente non poteva darmi.",
+    "intro": "Dal caricare contenuti in Linio al risolvere incidenti in Goldman Sachs. Nel mezzo, migrazioni frontend, ServiceNow, osservabilità e uno studio mio.",
     "founder": "Fondatore",
     "show_more": "Mostra di più",
     "show_less": "Mostra meno",
@@ -38,11 +38,11 @@
       },
       "1": {
         "company": "Goldman Sachs",
-        "role": "Software Engineer · AppBank (GSAM)",
+        "role": "L2 Support Engineer · AppBank (GSAM)",
         "employmentType": "Full-time",
         "period": "Apr 2026 - Presente",
-        "location": "Querétaro, Messico · Da remoto",
-        "description": "Software Engineer nella divisione AppBank di Goldman Sachs Asset Management (GSAM): mantengo le applicazioni interne dell'azienda affidabili, sicure e veloci da rilasciare, dal debug dei problemi in produzione all'automazione di ciò che nessuno dovrebbe fare due volte.",
+        "location": "Querétaro, Messico · Da remoto · Tramite Coforge",
+        "description": "Ingegnere di supporto L2 in AppBank, all'interno di Goldman Sachs Asset Management (GSAM). Mantengo affidabili e sicure le applicazioni interne: indago sui guasti in produzione e automatizzo il lavoro che si ripete.",
         "highlight": "Trasformo il lavoro operativo ripetitivo in automazioni con agenti IA, così il team dedica il proprio tempo all'ingegneria e non alle attività manuali.",
         "details": [
           "Ho verificato errori ed eseguito il debug di codice applicativo e database SQL, seguendo i problemi lungo tutto lo stack fino alla causa radice.",
@@ -236,34 +236,34 @@
     "hero": {
       "eyebrow": "Querétaro, Messico",
       "title": "Ciao, sono Manu.",
-      "arc": "Ho iniziato caricando contenuti su un sito web. Oggi costruisco sistemi in Goldman Sachs e dirigo il mio studio.",
-      "cta": "Comincia dall'inizio",
+      "arc": "Ho iniziato caricando contenuti su un sito web. Oggi risolvo incidenti in produzione in Goldman Sachs e dirigo il mio studio.",
+      "cta": "Scopri come sono arrivato qui",
       "alt": "Ritratto di Manu de Quevedo"
     },
     "profile": {
       "label": "Profilo",
-      "title": "Sobrio per design. Ambizioso per metodo.",
-      "intro": "Preferisco che sia il lavoro a parlare. Queste sono le regole con cui lo faccio.",
+      "title": "Come lavoro, con esempi.",
+      "intro": "Quattro abitudini, ognuna con un esempio reale.",
       "principles": [
         {
           "number": "01",
-          "title": "I dettagli non sono un extra. Sono il prodotto.",
-          "body": "Quell'ultimo 10% è ciò che separa una buona UI da una che si ricorda. Non mi fermo a ciò che funziona, mi fermo a ciò che è giusto."
+          "title": "Controllo ciò che nessuno ha chiesto di controllare.",
+          "body": "Ho provato il sito di Dyma Group su cinque larghezze di schermo, da 360 a 1440 px, finché nulla usciva dai bordi."
         },
         {
           "number": "02",
-          "title": "Sicurezza di default, non da checklist.",
-          "body": "Costruisco con OWASP, RLS e rate limiting fin dall'inizio. Un'interfaccia bellissima che espone dati non è un prodotto, è un rischio."
+          "title": "La sicurezza entra dal primo giorno.",
+          "body": "Il modulo di Dyma valida sul server, rifiuta altre origini e accetta cinque invii ogni dieci minuti per persona."
         },
         {
           "number": "03",
-          "title": "Mi faccio carico del problema, non del compito.",
-          "body": "Non scarico compiti sugli altri. Prendo un problema, sparisco per un po' e torno con qualcosa di meglio di quello che mi era stato chiesto."
+          "title": "Cerco la causa radice.",
+          "body": "Nel supporto seguo ogni guasto dall'applicazione fino al database, con Splunk, Grafana e CloudWatch."
         },
         {
           "number": "04",
-          "title": "Risultati prima del rumore.",
-          "body": "Misuro ciò che consegno. Se qualcosa è solo bello da vedere ma non migliora una metrica o la vita di chi lo usa, lo ripenso."
+          "title": "Misuro prima e dopo.",
+          "body": "In Bridge Capital le immagini sono passate da 32,9 MB a 5,7 MB, e i fotogrammi lenti durante lo scroll della pagina Chi siamo dal 20% al 7%."
         }
       ]
     },
@@ -290,7 +290,7 @@
       },
       "nextItems": [
         "Dall'automatizzare attività con l'IA al progettare flussi con agenti affidabili e misurabili.",
-        "Cloud, osservabilità e architettura: passare da frontend engineer ad architetto di sistemi.",
+        "Cloud, osservabilità e sicurezza: crescere dal frontend verso il DevSecOps.",
         "Costruire prodotti miei con l'IA al centro."
       ]
     },
@@ -302,38 +302,39 @@
         "title": "Breve termine",
         "horizon": "Prossimi 12 mesi",
         "items": [
-          "Consegnare i progetti in corso di Noctra Studio e lanciare Noctra Ops, Noctra Brand e Noctra Cal.",
-          "Approfondire l'ingegneria dei sistemi: cloud, osservabilità e architettura, partendo dal lavoro quotidiano in Goldman Sachs.",
+          "Crescere verso il DevSecOps: portare sicurezza e automazione in tutto il ciclo di rilascio.",
+          "Approfondire cloud, osservabilità e architettura partendo dal lavoro quotidiano in Goldman Sachs.",
           "Passare dall'automatizzare attività con l'IA al progettare flussi con agenti affidabili e misurabili.",
-          "Continuare a fare da mentore ad altri sviluppatori che stanno iniziando."
+          "Lanciare Noctra Ops e continuare a fare da mentore a chi sta iniziando a programmare."
         ]
       },
       "long": {
         "title": "Lungo termine",
         "horizon": "Da 3 a 5 anni",
         "items": [
-          "Consolidare Noctra Studio come studio di prodotto di riferimento per le aziende dell'America Latina, con software proprietario e ricavi ricorrenti.",
-          "Evolvere da frontend engineer ad architetto di sistemi, capace di progettare piattaforme complete da un capo all'altro.",
-          "Costruire prodotti miei con IA nativa, non come accessorio.",
+          "Progettare e gestire piattaforme complete e sicure, da un capo all'altro.",
+          "Costruire prodotti miei con l'IA al centro.",
+          "Far crescere Noctra Studio con software proprietario e ricavi ricorrenti.",
           "Condividere ciò che imparo: scrivere, fare da mentore e aprire parte del mio lavoro."
         ]
       }
     },
     "projects": {
       "label": "Progetti",
-      "title": "Lavoro consegnato.",
-      "intro": "Otto progetti online: clienti, il mio studio e due prodotti miei.",
+      "title": "Cosa ho risolto e come.",
+      "intro": "Cinque progetti per clienti, il mio studio e due prodotti miei.",
       "visit": "Visita il sito",
       "items": {
-        "bridge-capital": "Sito bilingue per una società di consulenza sugli investimenti. Consegnato in 3 settimane.",
-        "woodax-design": "Sito di marca e catalogo per falegnameria su misura, più il sito del suo servizio di taglio CNC (cnc.woodax.design).",
-        "4all": "Redesign del marchio e del sito web, più modelli di email personalizzati.",
-        "dyma-group": "Redesign del sito con uno stack moderno e render interattivi.",
-        "clover-and-tread": "Redesign completo del sito web di un'agenzia di marketing.",
-        "noctra-studio": "Il mio studio: sito, marchio e strumenti interni.",
-        "melior": "App di abitudini con diario privato cifrato sul dispositivo. In beta su invito.",
-        "abre-la-puerta": "Piattaforma per far conoscere e adottare cani e gatti in Messico. Appena lanciata."
-      }
+        "bridge-capital": "La società doveva trasmettere fiducia senza perdere la propria identità. Con Clover & Tread responsabile del marchio, ho curato design e sviluppo web: immagini più leggere dell'83%, garanzie normative in evidenza e un contatto con consenso chiaro.",
+        "woodax-design": "Un falegname con due attività e due pubblici diversi. Le ho separate in un sito editoriale per la falegnameria su misura e uno tecnico per il taglio CNC, entrambi su un solo codice.",
+        "4all": "Una consulenza B2B con un servizio difficile da spiegare. Ho organizzato il sito attorno al problema del cliente anziché alla tecnologia, con una pagina per ogni soluzione.",
+        "dyma-group": "Il sito mostrava un avviso di sicurezza per un SSL scaduto e si aggiornava via FTP. L'ho ricostruito: 20 pagine in due lingue, HTTPS che si rinnova da solo e modifiche reversibili.",
+        "clover-and-tread": "Un'agenzia di branding con un sito non all'altezza del suo lavoro. L'ho ridisegnato con un modulo in quattro passi che raccoglie servizio, tempi, budget e sfida.",
+        "noctra-studio": "Il mio studio per aziende dell'America Latina. Progetto, sviluppo e rispondo direttamente a ogni cliente.",
+        "melior": "Le app di abitudini mi creavano così tanto attrito che le abbandonavo. Ne ho fatta una con tre abitudini al massimo, senza serie da mantenere e con un diario cifrato sul dispositivo. In beta su invito.",
+        "abre-la-puerta": "Una piattaforma dove persone e associazioni pubblicano cani e gatti da adottare in Messico. Appena lanciata."
+      },
+      "case": "Leggi il caso"
     },
     "studio": {
       "label": "Collaborazioni",
@@ -349,7 +350,7 @@
       "email": "Email",
       "linkedin": "LinkedIn",
       "cv": "Scarica il CV (in inglese)",
-      "rights": "© 2026 Manu de Quevedo · Querétaro, Messico"
+      "rights": "© 2027 Manu de Quevedo · Querétaro, Messico"
     }
   }
 }

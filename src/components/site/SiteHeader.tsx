@@ -6,7 +6,7 @@ import { LogoMark } from "@/components/ui/LogoMark";
 import { LocaleToggle } from "./LocaleToggle";
 import { ThemeToggle } from "./ThemeToggle";
 
-const SECTIONS = ["profile", "journey", "stack", "goals", "projects"] as const;
+const SECTIONS = ["journey", "projects", "profile", "stack", "goals"] as const;
 
 // LocalTime shows the current time in Querétaro. It renders only after mount so server and client never disagree.
 function LocalTime() {

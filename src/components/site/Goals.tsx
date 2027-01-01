@@ -15,7 +15,7 @@ export function Goals() {
   const columns = [t.raw("short") as Horizon, t.raw("long") as Horizon];
 
   return (
-    <Section id="goals" index="04" label={t("label")} title={t("title")} intro={t("intro")}>
+    <Section id="goals" index="05" label={t("label")} title={t("title")} intro={t("intro")}>
       <div className="grid gap-px overflow-hidden rounded-[4px] border border-site-line bg-site-line md:grid-cols-2">
         {columns.map((col, c) => (
           <div key={c} className="bg-site-bg p-6 md:p-8">

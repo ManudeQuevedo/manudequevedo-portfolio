@@ -8,18 +8,18 @@ import { Projects } from "@/components/site/Projects";
 import { Studio } from "@/components/site/Studio";
 import { Contact } from "@/components/site/Contact";
 
-// HomePage is a single static-feeling page: who I am, profile, journey, stack, goals, projects, then the hand-off to Noctra Studio.
+// HomePage is a single static-feeling page: who I am, how I got here, the work, how I work, stack, goals, then the hand-off to Noctra Studio.
 export default function HomePage() {
   return (
     <div className="site min-h-screen">
       <SiteHeader />
       <main>
         <Hero />
-        <Profile />
         <Journey />
+        <Projects />
+        <Profile />
         <Stack />
         <Goals />
-        <Projects />
         <Studio />
       </main>
       <Contact />

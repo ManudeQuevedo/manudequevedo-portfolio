@@ -113,7 +113,7 @@ const RESUME: Record<Locale, ResumeContent> = {
       },
       {
         company: "Goldman Sachs (GSAM)",
-        role: "Software Engineer (AppBank)",
+        role: "L2 Support Engineer (AppBank, via Coforge)",
         period: "Apr 2026 - Present",
         location: "Querétaro, Mexico / Remote",
         bullets: [
@@ -264,7 +264,7 @@ const RESUME: Record<Locale, ResumeContent> = {
       },
       {
         company: "Goldman Sachs (GSAM)",
-        role: "Software Engineer (AppBank)",
+        role: "L2 Support Engineer (AppBank, vía Coforge)",
         period: "Abr 2026 – Actualidad",
         location: "Querétaro, México / Remoto",
         bullets: [

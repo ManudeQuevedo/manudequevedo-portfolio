@@ -19,7 +19,7 @@ export function Hero() {
             {t("arc")}
           </p>
           <a
-            href="#profile"
+            href="#journey"
             className="mt-12 inline-flex items-center gap-3 rounded-[4px] bg-site-text px-5 py-3 text-sm font-medium text-site-bg transition-opacity hover:opacity-85">
             {t("cta")} <span aria-hidden>↓</span>
           </a>
