@@ -66,7 +66,7 @@
   "experience": {
     "label": "Trayectoria",
     "headline": "El camino hasta aquí.",
-    "intro": "De construir e-commerce a escala a liderar sistemas UI en una firma global, y eventualmente fundar mi propio estudio. Cada rol me enseñó algo que el anterior no podía.",
+    "intro": "De subir contenido en Linio a resolver incidentes en Goldman Sachs. En medio, migraciones de frontend, ServiceNow, observabilidad y un estudio propio.",
     "founder": "Fundador",
     "show_more": "Ver más",
     "show_less": "Ver menos",
@@ -712,34 +712,34 @@
     "hero": {
       "eyebrow": "Querétaro, México",
       "title": "Hola, soy Manu.",
-      "arc": "Empecé subiendo contenido a un sitio web. Hoy construyo sistemas en Goldman Sachs y dirijo mi propio estudio.",
-      "cta": "Empieza por el principio",
+      "arc": "Empecé subiendo contenido a un sitio web. Hoy resuelvo incidentes en producción en Goldman Sachs y dirijo mi propio estudio.",
+      "cta": "Ver cómo llegué aquí",
       "alt": "Retrato de Manu de Quevedo"
     },
     "profile": {
       "label": "Perfil",
-      "title": "Sobrio por diseño. Ambicioso por método.",
-      "intro": "Prefiero que el trabajo hable. Estas son las reglas con las que lo hago.",
+      "title": "Cómo trabajo, con ejemplos.",
+      "intro": "Cuatro hábitos, cada uno con un ejemplo real.",
       "principles": [
         {
           "number": "01",
-          "title": "Los detalles no son extra. Son el producto.",
-          "body": "Ese último 10% es lo que separa a una buena UI de una que se recuerda. No me detengo en lo funcional, me detengo en lo correcto."
+          "title": "Reviso lo que nadie pidió revisar.",
+          "body": "El sitio de Dyma Group lo probé en cinco anchos de pantalla, de 360 a 1440 px, hasta que nada se desbordó."
         },
         {
           "number": "02",
-          "title": "Seguridad por defecto, no por checklist.",
-          "body": "Construyo con OWASP, RLS y rate-limiting desde el inicio. Una interfaz hermosa que expone datos no es un producto, es un riesgo."
+          "title": "La seguridad entra desde el primer día.",
+          "body": "El formulario de Dyma valida en el servidor, rechaza otros orígenes y limita a cinco envíos cada diez minutos por persona."
         },
         {
           "number": "03",
-          "title": "Soy dueño del problema, no de la tarea.",
-          "body": "No delego tareas pasivamente. Tomo problemas, desaparezco un rato y regreso con algo mejor de lo que me pidieron."
+          "title": "Busco la causa raíz.",
+          "body": "En soporte sigo cada falla desde la aplicación hasta la base de datos, con Splunk, Grafana y CloudWatch."
         },
         {
           "number": "04",
-          "title": "Resultados antes que ruido.",
-          "body": "Mido lo que entrego. Si algo solo luce bien pero no mejora una métrica o la vida de quien lo usa, lo replanteo."
+          "title": "Mido antes y después.",
+          "body": "En Bridge Capital las imágenes pasaron de 32.9 MB a 5.7 MB, y los cuadros lentos al hacer scroll en Nosotros, de 20 % a 7 %."
         }
       ]
     },
@@ -766,7 +766,7 @@
       },
       "nextItems": [
         "De automatizar tareas con IA a diseñar flujos con agentes confiables y medibles.",
-        "Cloud, observabilidad y arquitectura: pasar de frontend engineer a arquitecto de sistemas.",
+        "Cloud, observabilidad y seguridad: crecer de frontend hacia DevSecOps.",
         "Construir productos propios con IA en el centro."
       ]
     },
@@ -778,38 +778,39 @@
         "title": "Corto plazo",
         "horizon": "Próximos 12 meses",
         "items": [
-          "Entregar los proyectos en curso de Noctra Studio y lanzar Noctra Ops, Noctra Brand y Noctra Cal.",
-          "Profundizar en ingeniería de sistemas: cloud, observabilidad y arquitectura, desde el trabajo diario en Goldman Sachs.",
+          "Crecer hacia DevSecOps: llevar seguridad y automatización a todo el ciclo de entrega.",
+          "Profundizar en cloud, observabilidad y arquitectura desde el trabajo diario en Goldman Sachs.",
           "Pasar de automatizar tareas con IA a diseñar flujos con agentes confiables y medibles.",
-          "Seguir mentoreando a otros desarrolladores que están empezando."
+          "Lanzar Noctra Ops y seguir mentoreando a desarrolladores que están empezando."
         ]
       },
       "long": {
         "title": "Largo plazo",
         "horizon": "3 a 5 años",
         "items": [
-          "Consolidar Noctra Studio como estudio de producto de referencia para negocios en LATAM, con software propio y recurrente.",
-          "Evolucionar de frontend engineer a arquitecto de sistemas, capaz de diseñar plataformas completas de punta a punta.",
-          "Construir productos propios con IA nativa, no como complemento.",
+          "Diseñar y operar plataformas completas y seguras, de punta a punta.",
+          "Construir productos propios con IA en el centro.",
+          "Mantener Noctra Studio creciendo con software propio y recurrente.",
           "Compartir lo que aprendo: escribir, mentorear y abrir parte del trabajo."
         ]
       }
     },
     "projects": {
       "label": "Proyectos",
-      "title": "Trabajo entregado.",
-      "intro": "Ocho proyectos en línea: clientes, mi estudio y dos productos propios.",
+      "title": "Qué resolví y cómo.",
+      "intro": "Cuatro sitios de clientes, uno en colaboración, mi estudio y dos productos propios.",
       "visit": "Ver sitio",
       "items": {
-        "bridge-capital": "Sitio bilingüe para una asesoría de inversiones. Entregado en 3 semanas.",
-        "woodax-design": "Sitio de marca y catálogo para carpintería a medida, más el sitio de su servicio de corte CNC (cnc.woodax.design).",
-        "4all": "Rediseño de marca y de sitio web, más plantillas de correo personalizadas.",
-        "dyma-group": "Rediseño del sitio con un stack moderno y renders interactivos.",
-        "clover-and-tread": "Rediseño completo del sitio web de una agencia de marketing.",
-        "noctra-studio": "Mi estudio: sitio, marca y herramientas internas.",
-        "melior": "App de hábitos con diario privado cifrado en el dispositivo. En beta por invitación.",
-        "abre-la-puerta": "Plataforma de difusión y adopción de perros y gatos en México. Recién lanzada."
-      }
+        "bridge-capital": "La firma necesitaba transmitir confianza sin perder su identidad. Con Clover & Tread a cargo de la marca, hice el diseño y desarrollo web: imágenes 83 % más ligeras, respaldo regulatorio a la vista y un contacto con consentimiento claro.",
+        "woodax-design": "Un carpintero con dos negocios y dos públicos distintos. Los separé en un sitio editorial para carpintería a medida y otro técnico para corte CNC, ambos sobre un solo código.",
+        "4all": "Una consultoría B2B con un servicio difícil de explicar. Organicé el sitio por el problema del cliente en lugar de la tecnología, con una página por cada solución.",
+        "dyma-group": "Su sitio mostraba una advertencia de seguridad por un SSL vencido y se actualizaba por FTP. Lo reconstruí: 20 páginas en dos idiomas, HTTPS que se renueva solo y cambios que se pueden revertir.",
+        "clover-and-tread": "Una agencia de branding con un sitio que no estaba a la altura de su trabajo. Lo rediseñé con un formulario de cuatro pasos que entrega servicio, tiempos, presupuesto y reto.",
+        "noctra-studio": "Mi estudio para negocios en LATAM. Aquí diseño, desarrollo y respondo directo a cada cliente.",
+        "melior": "Las apps de hábitos me metían tanta fricción que las dejaba. Hice una con máximo tres hábitos, sin rachas y con diario cifrado en el dispositivo. En beta por invitación.",
+        "abre-la-puerta": "Una plataforma para que personas y asociaciones publiquen perros y gatos en adopción en México. Recién lanzada."
+      },
+      "case": "Ver el caso"
     },
     "studio": {
       "label": "Colaboraciones",
@@ -825,7 +826,7 @@
       "email": "Email",
       "linkedin": "LinkedIn",
       "cv": "Descargar CV",
-      "rights": "© 2026 Manu de Quevedo · Querétaro, México"
+      "rights": "© 2027 Manu de Quevedo · Querétaro, México"
     }
   }
 }

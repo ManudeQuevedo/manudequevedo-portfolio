@@ -19,7 +19,7 @@ export function Stack() {
   const nextItems = t.raw("nextItems") as string[];
 
   return (
-    <Section id="stack" index="03" label={t("label")} title={t("title")} intro={t("intro")}>
+    <Section id="stack" index="04" label={t("label")} title={t("title")} intro={t("intro")}>
       <div className="grid gap-12 lg:grid-cols-[1.5fr_1fr] lg:gap-16">
         <div>
           <h3 className="border-b border-site-line pb-3 font-data text-xs uppercase tracking-[0.14em] text-site-dim">

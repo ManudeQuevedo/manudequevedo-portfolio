@@ -66,7 +66,7 @@
   "experience": {
     "label": "Trajectory",
     "headline": "The journey so far.",
-    "intro": "From building e-commerce at scale to leading UI systems at a global firm, and eventually founding my own studio. Each role taught me something the previous one couldn't.",
+    "intro": "From uploading content at Linio to resolving incidents at Goldman Sachs. In between: frontend migrations, ServiceNow, observability and a studio of my own.",
     "founder": "Founder",
     "show_more": "Read more",
     "show_less": "Show less",
@@ -712,34 +712,34 @@
     "hero": {
       "eyebrow": "Querétaro, Mexico",
       "title": "Hi, I'm Manu.",
-      "arc": "I started out uploading content to a website. Today I build systems at Goldman Sachs and run my own studio.",
-      "cta": "Start from the beginning",
+      "arc": "I started out uploading content to a website. Today I resolve production incidents at Goldman Sachs and run my own studio.",
+      "cta": "See how I got here",
       "alt": "Portrait of Manu de Quevedo"
     },
     "profile": {
       "label": "Profile",
-      "title": "Sober by design. Ambitious by method.",
-      "intro": "I'd rather let the work speak. These are the rules I do it by.",
+      "title": "How I work, with examples.",
+      "intro": "Four habits, each with a real example.",
       "principles": [
         {
           "number": "01",
-          "title": "Details aren't extra. They're the product.",
-          "body": "The last 10% is what separates a good UI from one that gets remembered. I don't stop at functional. I stop at right."
+          "title": "I check what nobody asked me to check.",
+          "body": "I tested the Dyma Group site at five screen widths, from 360 to 1440 px, until nothing overflowed."
         },
         {
           "number": "02",
-          "title": "Security by default, not by checklist.",
-          "body": "I build with OWASP, RLS, and rate-limiting from the start. A beautiful interface that leaks data is a liability, not a product."
+          "title": "Security goes in on day one.",
+          "body": "Dyma's form validates on the server, rejects other origins and allows five submissions per person every ten minutes."
         },
         {
           "number": "03",
-          "title": "I own the problem, not just the task.",
-          "body": "I don't hand off tasks. I take problems, disappear for a while, and return with something better than what was asked for."
+          "title": "I look for the root cause.",
+          "body": "In support I follow each failure from the application down to the database, using Splunk, Grafana and CloudWatch."
         },
         {
           "number": "04",
-          "title": "Results over noise.",
-          "body": "I measure what I ship. If something only looks good but doesn't move a metric or help the person using it, I rethink it."
+          "title": "I measure before and after.",
+          "body": "At Bridge Capital, images went from 32.9 MB to 5.7 MB, and slow frames while scrolling the About page from 20% to 7%."
         }
       ]
     },
@@ -766,7 +766,7 @@
       },
       "nextItems": [
         "From automating tasks with AI to designing reliable, measurable agent workflows.",
-        "Cloud, observability and architecture: growing from frontend engineer into systems architect.",
+        "Cloud, observability and security: growing from frontend into DevSecOps.",
         "Build my own products with AI at the core."
       ]
     },
@@ -778,38 +778,39 @@
         "title": "Short term",
         "horizon": "Next 12 months",
         "items": [
-          "Deliver Noctra Studio's current projects and launch Noctra Ops, Noctra Brand and Noctra Cal.",
-          "Go deeper on systems engineering: cloud, observability and architecture, from my daily work at Goldman Sachs.",
+          "Grow into DevSecOps: bring security and automation to the whole delivery cycle.",
+          "Go deeper on cloud, observability and architecture through my daily work at Goldman Sachs.",
           "Move from automating tasks with AI to designing reliable, measurable agent workflows.",
-          "Keep mentoring developers who are just starting out."
+          "Launch Noctra Ops and keep mentoring developers who are just starting out."
         ]
       },
       "long": {
         "title": "Long term",
         "horizon": "3 to 5 years",
         "items": [
-          "Make Noctra Studio a reference product studio for businesses in LATAM, with recurring in-house software.",
-          "Grow from frontend engineer into a systems architect who can design full platforms end to end.",
-          "Build my own AI-native products, with AI at the core instead of as an add-on.",
+          "Design and operate complete, secure platforms end to end.",
+          "Build my own products with AI at the core.",
+          "Keep Noctra Studio growing with recurring in-house software.",
           "Share what I learn: write, mentor and open up part of my work."
         ]
       }
     },
     "projects": {
       "label": "Projects",
-      "title": "Shipped work.",
-      "intro": "Eight live projects: client work, my studio and two products of my own.",
+      "title": "What I solved, and how.",
+      "intro": "Four client sites, one collaboration, my studio and two products of my own.",
       "visit": "Visit site",
       "items": {
-        "bridge-capital": "Bilingual site for an investment advisory firm. Delivered in 3 weeks.",
-        "woodax-design": "Brand and catalog site for custom carpentry, plus the site for its CNC cutting service (cnc.woodax.design).",
-        "4all": "Brand and website redesign, plus custom email templates.",
-        "dyma-group": "Site redesign on a modern stack, with interactive renders.",
-        "clover-and-tread": "Full website redesign for a marketing agency.",
-        "noctra-studio": "My studio: site, brand and internal tools.",
-        "melior": "A habit app with a private, on-device encrypted journal. Invite-only beta.",
-        "abre-la-puerta": "An awareness and adoption platform for dogs and cats in Mexico. Just launched."
-      }
+        "bridge-capital": "The firm needed to convey trust without losing its identity. With Clover & Tread in charge of the brand, I did the web design and development: images 83% lighter, regulatory backing in plain sight and a contact form with clear consent.",
+        "woodax-design": "A carpenter with two businesses and two different audiences. I split them into an editorial site for custom carpentry and a technical one for CNC cutting, both on a single codebase.",
+        "4all": "A B2B consultancy whose service is hard to explain. I organized the site around the client's problem instead of the technology, with a page for each solution.",
+        "dyma-group": "Their site showed a security warning from an expired SSL certificate and was updated over FTP. I rebuilt it: 20 pages in two languages, HTTPS that renews itself and changes that can be rolled back.",
+        "clover-and-tread": "A branding agency whose site didn't match its work. I redesigned it with a four-step form that captures service, timing, budget and challenge.",
+        "noctra-studio": "My studio for businesses in LATAM. I design, build and answer to every client directly.",
+        "melior": "Habit apps gave me so much friction that I dropped them. I built one with three habits at most, no streaks and a journal encrypted on the device. Invite-only beta.",
+        "abre-la-puerta": "A platform where people and rescue groups can post dogs and cats for adoption in Mexico. Just launched."
+      },
+      "case": "Read the case"
     },
     "studio": {
       "label": "Collaborations",
@@ -825,7 +826,7 @@
       "email": "Email",
       "linkedin": "LinkedIn",
       "cv": "Download CV",
-      "rights": "© 2026 Manu de Quevedo · Querétaro, Mexico"
+      "rights": "© 2027 Manu de Quevedo · Querétaro, Mexico"
     }
   }
 }

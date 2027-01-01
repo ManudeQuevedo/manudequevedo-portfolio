@@ -13,7 +13,7 @@ export function Journey() {
   const items = Object.values(exp.raw("items") as Record<string, Items[number]>);
 
   return (
-    <Section id="journey" index="02" label={t("label")} title={t("title")} intro={exp("intro")}>
+    <Section id="journey" index="01" label={t("label")} title={t("title")} intro={exp("intro")}>
       <JourneyList items={items} founderLabel={t("founder")} />
     </Section>
   );

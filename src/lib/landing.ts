@@ -28,6 +28,8 @@ export interface LandingProject {
   // Screenshot (1280x800) and live URL in each locale, so the portfolio shows the site in the visitor's language.
   image: LocalizedValue;
   link: LocalizedValue;
+  // Slug of the full case study on noctra.studio/{locale}/work, when there is one.
+  caseStudy?: string;
 }
 
 const card = (name: string): LocalizedValue => ({
@@ -39,6 +41,7 @@ const card = (name: string): LocalizedValue => ({
 export const LANDING_PROJECTS: LandingProject[] = [
   {
     slug: "bridge-capital",
+    caseStudy: "bridge-capital",
     name: "Bridge Capital",
     category: "client",
     // The live site is Spanish-only for now, so both locales use the Spanish capture.
@@ -47,6 +50,7 @@ export const LANDING_PROJECTS: LandingProject[] = [
   },
   {
     slug: "woodax-design",
+    caseStudy: "woodax-design",
     name: "Woodax Design",
     category: "client",
     image: card("woodax"),
@@ -54,6 +58,7 @@ export const LANDING_PROJECTS: LandingProject[] = [
   },
   {
     slug: "4all",
+    caseStudy: "4all",
     name: "4all",
     category: "client",
     image: card("4all"),
@@ -61,6 +66,7 @@ export const LANDING_PROJECTS: LandingProject[] = [
   },
   {
     slug: "dyma-group",
+    caseStudy: "dyma-group",
     name: "Dyma Group",
     category: "client",
     image: card("dyma"),
@@ -68,6 +74,7 @@ export const LANDING_PROJECTS: LandingProject[] = [
   },
   {
     slug: "clover-and-tread",
+    caseStudy: "clover-tread",
     name: "Clover & Tread",
     category: "client",
     image: card("clover"),
