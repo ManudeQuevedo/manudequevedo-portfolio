@@ -24,16 +24,16 @@ export function LocaleToggle() {
   };
 
   return (
-    <div role="group" aria-label={t("language")} className="flex items-center gap-1 font-data text-xs uppercase">
+    <div role="group" aria-label={t("language")} className="flex items-center font-data sm:gap-1 text-xs uppercase">
       {LOCALES.map((locale, i) => (
-        <span key={locale} className="flex items-center gap-1">
+        <span key={locale} className="flex items-center sm:gap-1">
           {i > 0 ? <span className="text-site-dim">/</span> : null}
           <button
             type="button"
             onClick={() => switchLocale(locale)}
             disabled={pending}
             aria-current={current === locale ? "true" : undefined}
-            className={`px-1 py-2 transition-colors hover:text-site-text ${
+            className={`min-w-6! px-1 py-2 transition-colors hover:text-site-text ${
               current === locale ? "text-site-text" : "text-site-dim"
             }`}>
             {locale}
