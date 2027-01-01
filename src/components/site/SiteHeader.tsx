@@ -43,15 +43,15 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-site-line bg-site-bg/90 backdrop-blur">
-      <div className="mx-auto flex max-w-[1200px] items-center justify-between gap-6 px-5 py-3 md:px-8">
-        <div className="flex min-w-0 items-center gap-5">
-          <a href="#top" className="whitespace-nowrap text-sm font-bold tracking-tight sm:text-[15px]">
+      <div className="mx-auto flex max-w-[1200px] items-center justify-between gap-2 px-5 py-3 sm:gap-6 md:px-8">
+        <div className="flex shrink-0 items-center gap-5">
+          <a href="#top" className="inline-flex items-center whitespace-nowrap text-sm font-bold tracking-tight sm:text-[15px]">
             Manu de Quevedo
           </a>
           <LocalTime />
         </div>
 
-        <nav aria-label={t("header.menu")} className="hidden items-center gap-6 md:flex">
+        <nav aria-label={t("header.menu")} className="hidden items-center gap-6 lg:flex">
           {SECTIONS.map((key) => (
             <a
               key={key}
@@ -62,24 +62,27 @@ export function SiteHeader() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-2 sm:gap-4">
+        <div className="flex items-center gap-1.5 sm:gap-4">
           <LocaleToggle />
           <ThemeToggle />
           <a
             href={`https://noctra.studio/${locale}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="whitespace-nowrap rounded-[4px] border border-site-line px-3 py-2 text-sm transition-colors hover:border-site-accent hover:text-site-accent">
-            Noctra<span className="hidden sm:inline"> Studio</span> ↗
+            className="inline-flex items-center gap-1 whitespace-nowrap rounded-[4px] border border-site-line px-2 py-2 sm:px-3 text-sm transition-colors hover:border-site-accent hover:text-site-accent">
+            <span>
+              Noctra<span className="hidden sm:inline"> Studio</span>
+            </span>
+            <span>↗</span>
           </a>
         </div>
       </div>
 
       <nav
         aria-label={t("header.menu")}
-        className="flex gap-5 overflow-x-auto border-t border-site-line px-5 py-2 md:hidden [scrollbar-width:none]">
+        className="flex gap-5 overflow-x-auto border-t border-site-line px-5 md:px-8 lg:hidden [scrollbar-width:none]">
         {SECTIONS.map((key) => (
-          <a key={key} href={`#${key}`} className="shrink-0 py-1 text-sm text-site-muted">
+          <a key={key} href={`#${key}`} className="inline-flex min-h-11 shrink-0 items-center text-sm text-site-muted">
             {t(`nav.${key}`)}
           </a>
         ))}
