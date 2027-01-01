@@ -1,4 +1,6 @@
-import { getTranslations } from "next-intl/server";
+"use client";
+
+import { useTranslations } from "next-intl";
 import { Section } from "./Section";
 
 // Knowledge map: what I know (grouped), what I'm learning now, and where I'm aiming. No self-rated levels.
@@ -12,8 +14,8 @@ const KNOWN = {
 const LEARNING = ["AWS", "Cloudflare Workers", "Docker", "Kubernetes"] as const;
 const ORDER = ["frontend", "ai", "cloud", "security", "tools"] as const;
 
-export async function Stack() {
-  const t = await getTranslations("site.stack");
+export function Stack() {
+  const t = useTranslations("site.stack");
   const nextItems = t.raw("nextItems") as string[];
 
   return (
@@ -61,7 +63,7 @@ export async function Stack() {
             </h3>
             <ol className="mt-2">
               {nextItems.map((item, i) => (
-                <li key={item} className="flex gap-4 border-b border-site-line py-4 text-[15px] leading-[1.5] text-site-muted">
+                <li key={i} className="flex gap-4 border-b border-site-line py-4 text-[15px] leading-[1.5] text-site-muted">
                   <span className="font-data text-xs text-site-accent">{String(i + 1).padStart(2, "0")}</span>
                   {item}
                 </li>
