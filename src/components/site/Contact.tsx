@@ -1,11 +1,13 @@
-import { getLocale, getTranslations } from "next-intl/server";
+"use client";
+
+import { useLocale, useTranslations } from "next-intl";
 
 const EMAIL = "manu@noctra.studio";
 
 // Contact closes the page: a direct line for everything that is not a client project, plus a static oversized name.
-export async function Contact() {
-  const t = await getTranslations("site.contact");
-  const locale = await getLocale();
+export function Contact() {
+  const t = useTranslations("site.contact");
+  const locale = useLocale();
 
   return (
     <footer id="contact" className="overflow-hidden border-t border-site-line">
@@ -26,8 +28,8 @@ export async function Contact() {
                 { label: t("email"), value: EMAIL, href: `mailto:${EMAIL}` },
                 { label: t("linkedin"), value: "linkedin.com/in/manuelmatus", href: "https://linkedin.com/in/manuelmatus", external: true },
                 { label: t("cv"), value: "PDF", href: `/api/cv?locale=${locale}` },
-              ].map((row) => (
-                <li key={row.label} className="border-b border-site-line">
+              ].map((row, i) => (
+                <li key={i} className="border-b border-site-line">
                   <a
                     href={row.href}
                     {...(row.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}

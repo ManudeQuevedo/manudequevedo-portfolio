@@ -1,9 +1,11 @@
-import { getTranslations } from "next-intl/server";
+"use client";
+
+import { useTranslations } from "next-intl";
 import { Section } from "./Section";
 
 // Profile lists the working principles as a plain numbered grid.
-export async function Profile() {
-  const t = await getTranslations("site.profile");
+export function Profile() {
+  const t = useTranslations("site.profile");
   const principles = t.raw("principles") as { number: string; title: string; body: string }[];
 
   return (

@@ -1,10 +1,12 @@
-import { getLocale, getTranslations } from "next-intl/server";
+"use client";
+
+import { useLocale, useTranslations } from "next-intl";
 
 // Studio is the one contrasted block: every client collaboration is redirected to Noctra Studio from here.
-export async function Studio() {
-  const t = await getTranslations("site.studio");
-  const services = await getTranslations("landing.services");
-  const locale = await getLocale();
+export function Studio() {
+  const t = useTranslations("site.studio");
+  const services = useTranslations("landing.services");
+  const locale = useLocale();
   const items = services.raw("items") as { name: string }[];
 
   return (
@@ -29,9 +31,9 @@ export async function Studio() {
             </a>
             <div className="flex flex-wrap items-center gap-2">
               <span className="mr-1 font-data text-xs text-site-dim">{t("servicesLabel")}</span>
-              {items.map((s) => (
+              {items.map((s, i) => (
                 <span
-                  key={s.name}
+                  key={i}
                   className="rounded-[4px] border border-site-accent/25 px-2 py-1 font-data text-[11px] text-site-studio-text">
                   {s.name}
                 </span>

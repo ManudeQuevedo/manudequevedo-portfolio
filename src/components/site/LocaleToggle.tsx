@@ -1,9 +1,9 @@
 "use client";
 
-import { useEffect, useRef, useState, useTransition, type KeyboardEvent } from "react";
+import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import { Check, ChevronDown } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
-import { useRouter, usePathname } from "@/i18n/routing";
+import { useLocaleSwitch } from "@/components/providers/LocaleProvider";
 
 const LOCALES = [
   { code: "es", name: "Español" },
@@ -11,13 +11,11 @@ const LOCALES = [
   { code: "it", name: "Italiano" },
 ] as const;
 
-// LocaleToggle is a custom language menu: the box shows only the active locale, and switching keeps the scroll position.
+// LocaleToggle is a custom language menu: the box shows only the active locale, and choosing one swaps the texts in place.
 export function LocaleToggle() {
-  const router = useRouter();
-  const pathname = usePathname();
+  const { switchLocale, preloadLocales } = useLocaleSwitch();
   const current = useLocale();
   const t = useTranslations("landing.a11y");
-  const [pending, startTransition] = useTransition();
   const [open, setOpen] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
   const triggerRef = useRef<HTMLButtonElement>(null);
@@ -28,27 +26,23 @@ export function LocaleToggle() {
   // While open: focus the active language, and close on any press outside.
   useEffect(() => {
     if (!open) return;
+    preloadLocales();
     itemRefs.current[activeIndex]?.focus({ preventScroll: true });
     const onPointerDown = (e: PointerEvent) => {
       if (!rootRef.current?.contains(e.target as Node)) setOpen(false);
     };
     document.addEventListener("pointerdown", onPointerDown);
     return () => document.removeEventListener("pointerdown", onPointerDown);
-  }, [open, activeIndex]);
+  }, [open, activeIndex, preloadLocales]);
 
   const close = () => {
     setOpen(false);
     triggerRef.current?.focus({ preventScroll: true });
   };
 
-  const switchLocale = (locale: (typeof LOCALES)[number]["code"]) => {
+  const choose = (locale: (typeof LOCALES)[number]["code"]) => {
     close();
-    if (locale === current || pending) return;
-    const y = window.scrollY;
-    startTransition(() => {
-      router.replace(pathname, { locale, scroll: false });
-      requestAnimationFrame(() => window.scrollTo({ top: y, behavior: "auto" }));
-    });
+    void switchLocale(locale);
   };
 
   const onMenuKeyDown = (e: KeyboardEvent) => {
@@ -79,7 +73,6 @@ export function LocaleToggle() {
         aria-haspopup="menu"
         aria-expanded={open}
         aria-label={`${t("language")}: ${LOCALES[activeIndex].name}`}
-        disabled={pending}
         onClick={() => setOpen((v) => !v)}
         onKeyDown={(e) => {
           if (!open && (e.key === "ArrowDown" || e.key === "ArrowUp")) {
@@ -87,7 +80,7 @@ export function LocaleToggle() {
             setOpen(true);
           }
         }}
-        className={`flex h-9 items-center gap-1.5 rounded-[4px] border px-2.5 font-data text-xs outline-none transition-colors hover:border-site-text hover:text-site-text focus-visible:border-site-accent disabled:opacity-60 ${
+        className={`flex h-9 items-center gap-1.5 rounded-[4px] border px-2.5 font-data text-xs outline-none transition-colors hover:border-site-text hover:text-site-text focus-visible:border-site-accent ${
           open ? "border-site-text text-site-text" : "border-site-line text-site-muted"
         }`}>
         <span className="uppercase">{LOCALES[activeIndex].code}</span>
@@ -116,7 +109,7 @@ export function LocaleToggle() {
                 aria-checked={active}
                 tabIndex={-1}
                 lang={code}
-                onClick={() => switchLocale(code)}
+                onClick={() => choose(code)}
                 className={`flex min-h-10 w-full items-center gap-3 rounded-[2px] px-3 text-left text-sm outline-none transition-colors hover:bg-site-line/50 hover:text-site-text focus-visible:bg-site-line/50 focus-visible:text-site-text ${
                   active ? "text-site-text" : "text-site-muted"
                 }`}>

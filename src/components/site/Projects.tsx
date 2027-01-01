@@ -1,13 +1,15 @@
-import { getLocale, getTranslations } from "next-intl/server";
+"use client";
+
+import { useLocale, useTranslations } from "next-intl";
 import { LANDING_PROJECTS } from "@/lib/landing";
 import { Section } from "./Section";
 
 // Projects is an editorial list: one row per project, thumbnail on the right, whole row is the link.
-export async function Projects() {
+export function Projects() {
   // Project sites exist in Spanish and English only; every other locale gets the English one.
-  const locale = (await getLocale()) === "es" ? "es" : "en";
-  const t = await getTranslations("site.projects");
-  const cat = await getTranslations("landing.projects.categories");
+  const locale = useLocale() === "es" ? "es" : "en";
+  const t = useTranslations("site.projects");
+  const cat = useTranslations("landing.projects.categories");
 
   return (
     <Section id="projects" index="05" label={t("label")} title={t("title")} intro={t("intro")}>

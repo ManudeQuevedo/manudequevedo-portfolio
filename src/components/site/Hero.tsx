@@ -1,9 +1,11 @@
+"use client";
+
 import Image from "next/image";
-import { getTranslations } from "next-intl/server";
+import { useTranslations } from "next-intl";
 
 // Hero opens the professional autobiography: a greeting, one sentence that carries the whole arc, and a portrait. Nothing to sell, nothing to animate.
-export async function Hero() {
-  const t = await getTranslations("site.hero");
+export function Hero() {
+  const t = useTranslations("site.hero");
 
   return (
     <section id="top" className="mx-auto max-w-[1200px] px-5 pt-14 md:px-8 md:pt-20">

@@ -23,7 +23,7 @@ export function JourneyList({ items, founderLabel }: { items: Item[]; founderLab
         const isOpen = open === i;
         const panelId = `journey-panel-${i}`;
         return (
-          <div key={item.company} className="border-b border-site-line">
+          <div key={i} className="border-b border-site-line">
             <button
               type="button"
               aria-expanded={isOpen}
@@ -72,8 +72,8 @@ export function JourneyList({ items, founderLabel }: { items: Item[]; founderLab
                     ) : null}
                     {item.details?.length ? (
                       <ul className="mt-5 space-y-3 text-[15px] leading-relaxed text-site-muted">
-                        {item.details.map((d) => (
-                          <li key={d} className="flex gap-3">
+                        {item.details.map((d, j) => (
+                          <li key={j} className="flex gap-3">
                             <span aria-hidden className="mt-[0.7em] h-px w-3 shrink-0 bg-site-dim" />
                             <span>{d}</span>
                           </li>

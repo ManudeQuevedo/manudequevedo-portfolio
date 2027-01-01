@@ -1,9 +1,9 @@
-import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ThemeProvider } from "next-themes";
 import { routing } from "@/i18n/routing";
+import { LocaleProvider, type Locale } from "@/components/providers/LocaleProvider";
 
 const SITE_URL = "https://manudequevedo.com";
 const OG_LOCALES: Record<string, string> = { es: "es_MX", en: "en_US", it: "it_IT" };
@@ -84,9 +84,9 @@ export default async function LocaleLayout({
     <html lang={locale} suppressHydrationWarning>
       <body className="antialiased font-body bg-dark text-primary" style={{ backgroundColor: "#0a0a0a" }}>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
-          <NextIntlClientProvider messages={messages}>
+          <LocaleProvider locale={locale as Locale} messages={messages}>
             {children}
-          </NextIntlClientProvider>
+          </LocaleProvider>
         </ThemeProvider>
       </body>
     </html>
