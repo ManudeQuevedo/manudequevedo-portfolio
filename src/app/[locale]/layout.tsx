@@ -6,6 +6,7 @@ import { ThemeProvider } from "next-themes";
 import { routing } from "@/i18n/routing";
 
 const SITE_URL = "https://manudequevedo.com";
+const OG_LOCALES: Record<string, string> = { es: "es_MX", en: "en_US", it: "it_IT" };
 
 // generateMetadata builds the per-locale SEO and link-preview (Open Graph / X card) tags.
 export async function generateMetadata({
@@ -21,18 +22,26 @@ export async function generateMetadata({
   const description = t("description");
   const url = `${SITE_URL}/${locale}`;
   const image = {
-    url: `${SITE_URL}/og/og-${locale}.png`,
+    url: `${SITE_URL}/og/manu-de-quevedo-${locale}.png`,
     width: 1200,
     height: 630,
+    type: "image/png",
     alt: t("ogAlt"),
   };
 
   return {
     title,
     description,
+    icons: {
+      icon: [
+        { url: "/favicon.ico", sizes: "16x16 32x32 48x48" },
+        { url: "/favicon.svg", type: "image/svg+xml" },
+      ],
+      apple: "/apple-touch-icon.png",
+    },
     alternates: {
       canonical: url,
-      languages: { es: `${SITE_URL}/es`, en: `${SITE_URL}/en` },
+      languages: { es: `${SITE_URL}/es`, en: `${SITE_URL}/en`, it: `${SITE_URL}/it` },
     },
     openGraph: {
       type: "website",
@@ -40,7 +49,7 @@ export async function generateMetadata({
       title,
       description,
       url,
-      locale: locale === "es" ? "es_MX" : "en_US",
+      locale: OG_LOCALES[locale],
       images: [image],
     },
     twitter: {

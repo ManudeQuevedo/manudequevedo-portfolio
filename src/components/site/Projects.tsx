@@ -4,7 +4,8 @@ import { Section } from "./Section";
 
 // Projects is an editorial list: one row per project, thumbnail on the right, whole row is the link.
 export async function Projects() {
-  const locale = (await getLocale()) === "en" ? "en" : "es";
+  // Project sites exist in Spanish and English only; every other locale gets the English one.
+  const locale = (await getLocale()) === "es" ? "es" : "en";
   const t = await getTranslations("site.projects");
   const cat = await getTranslations("landing.projects.categories");
 

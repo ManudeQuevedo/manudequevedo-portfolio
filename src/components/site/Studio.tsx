@@ -21,7 +21,7 @@ export async function Studio() {
 
           <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-6">
             <a
-              href={`https://noctra.studio/${locale}`}
+              href={`https://noctra.studio/${locale === "es" ? "es" : "en"}`}
               target="_blank"
               rel="noopener noreferrer"
               className="rounded-[4px] bg-site-accent px-5 py-3 text-sm font-medium text-site-on-accent transition-opacity hover:opacity-85">
