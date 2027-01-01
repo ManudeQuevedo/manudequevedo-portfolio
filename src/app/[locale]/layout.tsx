@@ -5,7 +5,10 @@ import { ThemeProvider } from "next-themes";
 import { routing } from "@/i18n/routing";
 import { LocaleProvider, type Locale } from "@/components/providers/LocaleProvider";
 
-const SITE_URL = "https://manudequevedo.com";
+// The apex domain redirects to www, and link previews are cached by this URL, so it has to be the final one.
+const SITE_URL = "https://www.manudequevedo.com";
+// Bump when the icons change: browsers keep favicons for a long time.
+const ICON_VERSION = "2";
 const OG_LOCALES: Record<string, string> = { es: "es_MX", en: "en_US", it: "it_IT" };
 
 // generateMetadata builds the per-locale SEO and link-preview (Open Graph / X card) tags.
@@ -34,10 +37,10 @@ export async function generateMetadata({
     description,
     icons: {
       icon: [
-        { url: "/favicon.ico", sizes: "16x16 32x32 48x48" },
-        { url: "/favicon.svg", type: "image/svg+xml" },
+        { url: `/favicon.ico?v=${ICON_VERSION}`, sizes: "16x16 32x32 48x48" },
+        { url: `/favicon.svg?v=${ICON_VERSION}`, type: "image/svg+xml" },
       ],
-      apple: "/apple-touch-icon.png",
+      apple: `/apple-touch-icon.png?v=${ICON_VERSION}`,
     },
     alternates: {
       canonical: url,
