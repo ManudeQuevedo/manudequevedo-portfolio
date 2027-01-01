@@ -4,7 +4,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { LANDING_PROJECTS } from "@/lib/landing";
 import { Section } from "./Section";
 
-const LINK = "inline-flex items-center underline-offset-4 transition-colors hover:text-site-text hover:underline";
+const LINK = "inline-flex min-h-6 items-center underline-offset-4 transition-colors hover:text-site-text hover:underline";
 
 // Projects is an editorial list: the problem and what I did about it, with the live site and the full case study one click away.
 export function Projects() {
@@ -34,7 +34,7 @@ export function Projects() {
               </h3>
               <p className="mt-2 max-w-[52ch] text-[15px] leading-relaxed text-site-muted">{t(`items.${p.slug}`)}</p>
               <p className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 font-data text-xs text-site-dim">
-                <span>{cat(p.category)}</span>
+                <span className="inline-flex min-h-6 items-center">{cat(p.category)}</span>
                 {p.caseStudy ? (
                   <a
                     href={`https://www.noctra.studio/${current}/work/${p.caseStudy}`}
